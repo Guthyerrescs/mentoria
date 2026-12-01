@@ -1,4 +1,4 @@
-# Mentoria Médica Dr. Guthyerres Carvalho
+# Mentoria GC · Dr. Guthyerres Carvalho
 User-agent: *
 Allow: /
 
