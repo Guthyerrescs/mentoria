@@ -432,7 +432,7 @@ home_body = f'''<main id="conteudo">
 </blockquote>
 </article>
 <article class="t-card reveal">
-<div class="t-person"><span class="t-initials" aria-hidden="true">LM</span><div><b>Dra. Luana Marroni</b><span>Pós-graduada em endocrinologia</span></div></div>
+<div class="t-person"><span class="t-initials" aria-hidden="true">LM</span><div><b>Dra. Luana Marroni</b><span>Pós-graduada em endocrinologia · CRM-RJ 52127123-7</span></div></div>
 <blockquote>
 <p>“Quando falo que a sua mentoria foi uma virada de chave é porque realmente foi. Melhor decisão que eu tomei.”</p>
 <p>“Quando eu entrei na mentoria, eu falei que o meu sonho era dobrar o faturamento, que se você conseguisse me ajudar nisso até o final da mentoria eu estava muito feliz. Mais que tripliquei o faturamento. Surreal, nem eu acredito nesse crescimento tão rápido.”</p>
