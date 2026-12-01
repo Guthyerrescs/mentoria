@@ -8,7 +8,6 @@ WA = "https://wa.me/qr/2AH46FUENFT7P1"
 IG = "https://www.instagram.com/guthyerrescs/"
 LINKTREE = "https://linktr.ee/DrGuthyerrescarvalho"
 MAP_BARRA = "https://www.google.com/maps/search/?api=1&query=Av.+Jo%C3%A3o+Cabral+de+Mello+Neto%2C+850%2C+Barra+da+Tijuca%2C+Rio+de+Janeiro"
-MAP_LEBLON = "https://www.google.com/maps/search/?api=1&query=Rua+Almirante+Guilhem%2C+366%2C+Leblon%2C+Rio+de+Janeiro"
 MODIFIED = "2026-12-01"
 EXT = 'target="_blank" rel="noopener"'
 
@@ -41,7 +40,6 @@ ORG = {
 }
 PLACES = [
     {"@type": "Place", "name": "Barra da Tijuca", "address": {"@type": "PostalAddress", "streetAddress": "Av. João Cabral de Mello Neto, 850", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22775-057", "addressCountry": "BR"}},
-    {"@type": "Place", "name": "Leblon", "address": {"@type": "PostalAddress", "streetAddress": "Rua Almirante Guilhem, 366", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22440-000", "addressCountry": "BR"}},
 ]
 WEBSITE = {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Mentoria Médica Dr. Guthyerres Carvalho", "inLanguage": "pt-BR", "publisher": {"@id": BASE + "/#organizacao"}}
 
@@ -181,7 +179,7 @@ FAQ_HOME = [
     ("Moro fora do Rio de Janeiro. Consigo fazer a mentoria?",
      "<p>Sim. Quem mora fora costuma escolher o formato online e encaixar dois ou três dias seguidos de consultório quando viaja para o Rio de Janeiro.</p>"),
     ("Onde acontece a prática em consultório?",
-     "<p>No Rio de Janeiro, nas unidades da Barra da Tijuca (Av. João Cabral de Mello Neto, 850) e do Leblon (Rua Almirante Guilhem, 366).</p>"),
+     "<p>Na Clínica QORA, na Barra da Tijuca, Rio de Janeiro (Av. João Cabral de Mello Neto, 850, bloco 2, sala 323).</p>"),
     ("Como funciona a prática clínica supervisionada?",
      "<p>O médico acompanha atendimentos reais lado a lado com o Dr. Guthyerres: apenas o mentorado, o paciente e o mentor. Ele vê as condutas, a história de cada paciente, como os tratamentos e os implantes são apresentados e como a clínica funciona como um todo. Todas as prescrições e condutas ficam abertas para discussão.</p>"),
     ("Quais temas são abordados?",
@@ -584,12 +582,12 @@ home_body = f'''<main id="conteudo">
 <div class="wrap">
 <div class="section-head reveal">
 <p class="kicker"><i>09</i> Onde acontece</p>
-<h2 id="h-locais">Locais de atendimento <em>no Rio de Janeiro</em></h2>
-<p>As mentorias e os atendimentos acontecem em duas unidades.</p>
+<h2 id="h-locais">No Rio de Janeiro <em>e online</em></h2>
+<p>A vivência em consultório acontece na Clínica QORA, na Barra da Tijuca. As aulas e as discussões de caso são feitas por videochamada.</p>
 </div>
 <div class="places reveal">
-<article><h3>Barra da Tijuca</h3><address>Av. João Cabral de Mello Neto, 850<br>Barra da Tijuca, Rio de Janeiro – RJ<br>CEP 22775-057</address><a class="link" href="{MAP_BARRA}" {EXT}>Ver no mapa</a></article>
-<article><h3>Leblon</h3><address>Rua Almirante Guilhem, 366 – 5º, 8º e 9º andares<br>Leblon, Rio de Janeiro – RJ<br>CEP 22440-000</address><a class="link" href="{MAP_LEBLON}" {EXT}>Ver no mapa</a></article>
+<article><h3>Clínica QORA · Barra da Tijuca</h3><address>Av. João Cabral de Mello Neto, 850, bloco 2, sala 323<br>Barra da Tijuca, Rio de Janeiro – RJ<br>CEP 22775-057</address><a class="link" href="{MAP_BARRA}" {EXT}>Ver no mapa</a></article>
+<article><h3>Online</h3><address>Aulas e discussões de caso por videochamada, de qualquer lugar do Brasil.<br>As aulas ficam gravadas para rever.</address><a class="link" href="#formatos">Ver os dois formatos</a></article>
 </div>
 <div class="callout reveal" id="contato">
 <div><h3>Agende uma videochamada</h3><p>Quer tirar todas as dúvidas antes de se inscrever na mentoria ou no curso? Agende uma videochamada com a equipe e entenda, de forma clara e personalizada, como funciona a metodologia.</p></div>
@@ -821,7 +819,7 @@ write("site.webmanifest", json.dumps({
 faq_md = "\n".join(f"### {strip_tags(q)}\n{strip_tags(a)}\n" for q, a in FAQ_HOME)
 write("llms.txt", f"""# Mentoria Médica Dr. Guthyerres Carvalho
 
-> Treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas gravadas, discussão de casos reais e vivência em consultório, no Rio de Janeiro (Barra da Tijuca e Leblon). Mentor: Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126.
+> Treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas gravadas, discussão de casos reais e vivência em consultório, no Rio de Janeiro (Clínica QORA, Barra da Tijuca). Mentor: Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126.
 
 ## Fatos principais
 
@@ -834,7 +832,7 @@ write("llms.txt", f"""# Mentoria Médica Dr. Guthyerres Carvalho
 - Suporte: grupo fechado com todos os mentorados ativos, com casos e dúvidas respondidos pelo mentor.
 - Garantia: reembolso se o participante estiver acompanhando as aulas e não sentir que estão sendo úteis.
 - Não é indicada para: médicos que pretendem atender por planos de saúde ou a preços populares, ou que buscam protocolos prontos.
-- Locais: Av. João Cabral de Mello Neto, 850, Barra da Tijuca; Rua Almirante Guilhem, 366, Leblon. Rio de Janeiro, RJ, Brasil.
+- Local: Clínica QORA, Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, Brasil. Aulas e discussões de caso por videochamada.
 - Inscrição: formulário de candidatura em {FORM}
 - Contato: WhatsApp +55 21 99038-4471; guthyerrescarvalho@hotmail.com; Instagram @guthyerrescs
 
