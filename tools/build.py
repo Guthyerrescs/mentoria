@@ -39,7 +39,7 @@ ORG = {
     "address": {"@type": "PostalAddress", "streetAddress": "Av. João Cabral de Mello Neto, 850, bl 2, sl 323", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22775-057", "addressCountry": "BR"},
 }
 PLACES = [
-    {"@type": "Place", "name": "Barra da Tijuca", "address": {"@type": "PostalAddress", "streetAddress": "Av. João Cabral de Mello Neto, 850", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22775-057", "addressCountry": "BR"}},
+    {"@type": "Place", "name": "Clínica QORA", "url": "https://clinicaqora.com.br/", "address": {"@type": "PostalAddress", "streetAddress": "Av. João Cabral de Mello Neto, 850, bl 2, sl 323", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22775-057", "addressCountry": "BR"}},
 ]
 WEBSITE = {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Mentoria Médica Dr. Guthyerres Carvalho", "inLanguage": "pt-BR", "publisher": {"@id": BASE + "/#organizacao"}}
 
@@ -583,10 +583,10 @@ home_body = f'''<main id="conteudo">
 <div class="section-head reveal">
 <p class="kicker"><i>09</i> Onde acontece</p>
 <h2 id="h-locais">No Rio de Janeiro <em>e online</em></h2>
-<p>A vivência em consultório acontece na Clínica QORA, na Barra da Tijuca. As aulas e as discussões de caso são feitas por videochamada.</p>
+<p>A vivência em consultório acontece na <a href="https://clinicaqora.com.br/" target="_blank" rel="noopener">Clínica QORA</a>, na Barra da Tijuca. As aulas e as discussões de caso são feitas por videochamada.</p>
 </div>
 <div class="places reveal">
-<article><h3>Clínica QORA · Barra da Tijuca</h3><address>Av. João Cabral de Mello Neto, 850, bloco 2, sala 323<br>Barra da Tijuca, Rio de Janeiro – RJ<br>CEP 22775-057</address><a class="link" href="{MAP_BARRA}" {EXT}>Ver no mapa</a></article>
+<article><h3>Clínica QORA · Barra da Tijuca</h3><address>Av. João Cabral de Mello Neto, 850, bloco 2, sala 323<br>Barra da Tijuca, Rio de Janeiro – RJ<br>CEP 22775-057</address><p class="place-links"><a class="link" href="{MAP_BARRA}" {EXT}>Ver no mapa</a><a class="link" href="https://clinicaqora.com.br/" {EXT}>Site da Clínica QORA</a></p></article>
 <article><h3>Online</h3><address>Aulas e discussões de caso por videochamada, de qualquer lugar do Brasil.<br>As aulas ficam gravadas para rever.</address><a class="link" href="#formatos">Ver os dois formatos</a></article>
 </div>
 <div class="callout reveal" id="contato">
