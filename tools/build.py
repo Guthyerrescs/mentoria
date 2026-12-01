@@ -455,6 +455,16 @@ home_body = f'''<main id="conteudo">
 <p class="t-note">Depoimento em vídeo, com 1 min 22 s, gravado no consultório em conversa com o Dr. Guthyerres.</p>
 </div>
 </article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dr-rodrigo-chambarelli-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Rodrigo Chambarelli"><source src="/assets/video/depoimento-dr-rodrigo-chambarelli.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dr. Rodrigo Chambarelli</b><span>Pós-graduado em endocrinologia · CRM-RJ 52-0125177-5</span></div></div>
+<blockquote>
+<p>“Foi um verdadeiro divisor de águas.”</p>
+<p>“Foi na mentoria que eu realmente evoluí. A prática faz toda diferença.”</p>
+</blockquote>
+</div>
+</article>
 <article class="t-card reveal">
 <div class="t-person"><span class="t-initials" aria-hidden="true">FJ</span><div><b>Dra. Fabiane Jardim</b><span>Oftalmologista</span></div></div>
 <blockquote>
