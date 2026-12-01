@@ -281,3 +281,11 @@ details.more[open] summary{display:none}
 .t-feature p{color:#bdb7cf;max-width:48ch}
 .t-feature .btn{margin-top:14px}
 @media (max-width:640px){.t-feature{grid-template-columns:1fr}.t-feature video{max-width:260px;margin:0 auto}}
+
+/* formats */
+.formats{margin-top:clamp(40px,6vw,72px)}
+.formats>h3{font-size:clamp(1.6rem,2.8vw,2.3rem);color:var(--navy);margin-bottom:clamp(20px,3vw,32px)}
+.formats .places p{color:var(--muted)}
+.formats .check{margin-top:8px}
+.formats .check li{font-size:.98rem}
+.formats .check li:last-child{border-bottom:0}
