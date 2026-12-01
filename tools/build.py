@@ -430,13 +430,16 @@ home_body = f'''<main id="conteudo">
 </details>
 </blockquote>
 </article>
-<article class="t-card reveal">
-<div class="t-person"><span class="t-initials" aria-hidden="true">LM</span><div><b>Dra. Luana Marroni</b><span>Pós-graduada em endocrinologia · CRM-RJ 52127123-7</span></div></div>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-luana-marroni-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo da Dra. Luana Marroni"><source src="/assets/video/depoimento-dra-luana-marroni.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dra. Luana Marroni</b><span>Pós-graduada em endocrinologia · CRM-RJ 52127123-7</span></div></div>
 <blockquote>
 <p>“Quando falo que a sua mentoria foi uma virada de chave é porque realmente foi. Melhor decisão que eu tomei.”</p>
 <p>“Quando eu entrei na mentoria, eu falei que o meu sonho era dobrar o faturamento, que se você conseguisse me ajudar nisso até o final da mentoria eu estava muito feliz. Mais que tripliquei o faturamento. Surreal, nem eu acredito nesse crescimento tão rápido.”</p>
 <p>“A Luanne me falou uma vez que a gente saía da mentoria pensando igual a você, e não é que acontece mesmo?! Vou renovar.”</p>
 </blockquote>
+</div>
 </article>
 <article class="t-card reveal">
 <div class="t-person"><span class="t-initials" aria-hidden="true">MF</span><div><b>Dra. Mayara Farias</b><span>Pós-graduada em endocrinologia</span></div></div>
