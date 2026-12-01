@@ -272,3 +272,12 @@ details.more[open] summary{display:none}
 .gallery figcaption{font-size:.84rem;color:var(--muted);margin-top:12px;padding-left:14px;border-left:2px solid var(--gold)}
 .t-initials{flex:none;width:64px;height:64px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:1.3rem;letter-spacing:.02em}
 @media (max-width:640px){.gallery{grid-template-columns:1fr}}
+
+/* featured video */
+.t-feature{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:clamp(28px,5vw,64px);align-items:center;background:var(--navy);color:#e9e4f2;padding:clamp(24px,4vw,48px);border-radius:4px;margin-bottom:clamp(20px,3vw,36px)}
+.t-feature video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:4px;background:var(--navy-3)}
+.t-feature .kicker{color:var(--gold)}
+.t-feature h3{font-size:clamp(1.6rem,2.8vw,2.3rem);color:#fff;margin-bottom:16px;max-width:18ch}
+.t-feature p{color:#bdb7cf;max-width:48ch}
+.t-feature .btn{margin-top:14px}
+@media (max-width:640px){.t-feature{grid-template-columns:1fr}.t-feature video{max-width:260px;margin:0 auto}}
