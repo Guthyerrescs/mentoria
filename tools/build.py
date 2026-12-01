@@ -409,7 +409,6 @@ home_body = f'''<main id="conteudo">
 <p class="kicker">Vídeo · 3 min 26 s</p>
 <h3>Os mentorados contam, com as próprias palavras</h3>
 <p>Médicos que passaram pela mentoria falam sobre a vivência no consultório, a prática com implantes e o que mudou na rotina e na carreira depois do programa.</p>
-<p class="credits">Entre os participantes: <strong>Dra. Thais Burity</strong> (CRM-RJ 1087983) e <strong>Dr. Rodrigo Chambarelli</strong> (CRM-RJ 52-0125177-5), ambos pós-graduados em endocrinologia.</p>
 <a class="btn" href="{FORM}" {EXT}>Quero participar da mentoria</a>
 </div>
 </div>
@@ -466,6 +465,13 @@ home_body = f'''<main id="conteudo">
 <p>“Eu tenho hoje um faturamento acima de 100 mil e era uma meta de vida. Hoje eu já tenho até outras metas, então fiquei extremamente satisfeita em ter feito a mentoria do Guthyerres e essa parceria que dá tão certo. Então eu oriento todo mundo a confiar no Guthyerres, que tem uma metodologia excelente para ensinar e muita paciência.”</p>
 </details>
 </blockquote>
+</div>
+</article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-thais-burity-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo da Dra. Thais Burity"><source src="/assets/video/depoimento-dra-thais-burity.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dra. Thais Burity</b><span>Pós-graduada em endocrinologia · CRM-RJ 1087983</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 2 min 44 s, sobre a experiência na mentoria e a segurança que ela trouxe para o consultório.</p>
 </div>
 </article>
 <article class="t-card reveal">
