@@ -364,7 +364,7 @@ home_body = f'''<main id="conteudo">
 <h2 id="h-sobre">Quem é o <em>Dr. Guthyerres Carvalho</em></h2>
 <span class="cred">Médico · CRM-RJ 01070126</span>
 <p style="margin-top:24px">Dr. Guthyerres Carvalho Santos é médico com formação em Medicina Esportiva e atuação nas áreas de emagrecimento, tratamento hormonal, menopausa e lipedema.</p>
-<p>É reconhecido por uma abordagem ampla, que vai além dos sintomas e considera a história de vida e os aspectos metabólicos, emocionais e comportamentais de cada paciente. Mantém formação continuada, com participação em programas internacionais, incluindo cursos em Harvard.</p>
+<p>É reconhecido por uma abordagem ampla, que vai além dos sintomas e considera a história de vida e os aspectos metabólicos, emocionais e comportamentais de cada paciente. Mantém formação continuada, com participação em programas internacionais, incluindo curso de educação médica continuada da Harvard Medical School.</p>
 <p>Hoje, cerca de 60% a 70% dos seus atendimentos são de mulheres na menopausa, e grande parte dos seus pacientes, homens e mulheres, usa implantes hormonais há bastante tempo. Com prática baseada em evidências, acompanha centenas de pacientes e recebe e treina médicos que desejam aprofundar seus conhecimentos em performance, hormônios e emagrecimento. Com suas estratégias de mentoria, já ajudou outros médicos a chegarem aos 100 mil de faturamento pela primeira vez.</p>
 <ul class="chips" aria-label="Áreas de atuação">
 <li>Emagrecimento</li><li>Reposição hormonal</li><li>Lipedema</li><li>Medicina esportiva</li><li>Menopausa</li><li>Qualidade de vida</li>
