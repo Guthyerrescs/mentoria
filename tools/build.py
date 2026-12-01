@@ -491,6 +491,13 @@ home_body = f'''<main id="conteudo">
 <p class="t-note">Depoimento em vídeo, com 1 min 30 s, sobre o que mudou no consultório e na carreira depois da mentoria.</p>
 </div>
 </article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dr-vinicius-carvalho-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Vinícius Carvalho"><source src="/assets/video/depoimento-dr-vinicius-carvalho.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dr. Vinícius Carvalho</b><span>Médico · CRM 47449 · Lajeado</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 1 min 30 s, de um mentorado que veio de Lajeado acompanhar o consultório no Rio de Janeiro.</p>
+</div>
+</article>
 <article class="t-card reveal">
 <div class="t-person"><span class="t-initials" aria-hidden="true">ND</span><div><b>Dra. Natasha Dutra</b><span>Pós-graduada em endocrinologia · CRM 112282-7</span></div></div>
 <blockquote>
