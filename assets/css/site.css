@@ -306,3 +306,7 @@ details.more[open] summary{display:none}
 .features article:first-child p{color:#c9c3da}
 .features article:first-child .link{color:var(--gold)}
 @media (max-width:640px){.features article{grid-template-columns:1fr}.features .n{grid-row:auto}.features p{grid-column:1}}
+.formats .places article{display:flex;flex-direction:column}
+.formats .places .fmt-note{margin:auto 0 0;padding:16px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;font-size:.94rem;line-height:1.55;color:#3b3750}
+.formats .places .fmt-note strong{color:var(--navy)}
+.formats .check{margin-bottom:22px}

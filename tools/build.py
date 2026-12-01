@@ -310,11 +310,12 @@ home_body = f'''<main id="conteudo">
 <h3>Dois formatos, o mesmo conteúdo</h3>
 <div class="places">
 <article><h3>Presencial</h3><p>Além das aulas, você acompanha o Dr. Guthyerres no consultório uma vez a cada duas semanas. Esses dias ficam reservados para você desde o fechamento do contrato.</p>
-<ul class="check"><li>Aulas da mentoria, gravadas para rever</li><li>Consultório a cada duas semanas, com datas reservadas</li><li>Prática presencial da técnica de colocação de implantes</li><li>Grupo fechado de mentorados</li></ul></article>
+<ul class="check"><li>Aulas da mentoria, gravadas para rever</li><li>Consultório a cada duas semanas, com datas reservadas</li><li>Prática presencial da técnica de colocação de implantes</li><li>Grupo fechado de mentorados</li></ul>
+<p class="fmt-note"><strong>Na prática:</strong> os médicos que vêm ao consultório sempre percebem a diferença que esses dias fazem, principalmente na técnica de colocação de implantes.</p></article>
 <article><h3>Online</h3><p>Além das aulas, o Dr. Guthyerres separa os casos mais interessantes do consultório para discussão, principalmente os que fogem do comum e os que tiveram algum efeito fora do esperado.</p>
-<ul class="check"><li>Aulas da mentoria, gravadas para rever</li><li>Discussão de casos reais selecionados</li><li>Dias de consultório avulsos, pagos à parte, quando você quiser vir</li><li>Grupo fechado de mentorados</li></ul></article>
+<ul class="check"><li>Aulas da mentoria, gravadas para rever</li><li>Discussão de casos reais selecionados</li><li>Dias avulsos de consultório, pagos à parte</li><li>Grupo fechado de mentorados</li></ul>
+<p class="fmt-note"><strong>Mora fora do Rio?</strong> A maioria escolhe o online e encaixa dois ou três dias seguidos de consultório quando viaja para a cidade. A técnica de colocação de implantes tem vídeo com o passo a passo.</p></article>
 </div>
-<p class="disclaimer">Quem mora fora do Rio de Janeiro costuma escolher o formato online e encaixar dois ou três dias seguidos de consultório quando viaja para a cidade. A técnica de colocação de implantes tem vídeo com o passo a passo, e os dias presenciais fazem diferença na prática.</p>
 </div>
 
 <div class="gallery reveal">
