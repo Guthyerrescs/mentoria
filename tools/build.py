@@ -448,6 +448,13 @@ home_body = f'''<main id="conteudo">
 <p>“Você e Juliana me tiraram de um burnout. Eu quebrei o pé e, se não fosse a mentoria, eu não iria nem pagar as minhas contas, porque não consegui fazer todos os plantões. Parece apelação de programa de TV, mas é real.”</p>
 </blockquote>
 </article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-laila-poster.webp" width="360" height="640" aria-label="Depoimento em vídeo da Dra. Laila"><source src="/assets/video/depoimento-dra-laila.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dra. Laila</b><span>Médica mentorada</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 1 min 22 s, gravado no consultório em conversa com o Dr. Guthyerres.</p>
+</div>
+</article>
 <article class="t-card reveal">
 <div class="t-person"><span class="t-initials" aria-hidden="true">FJ</span><div><b>Dra. Fabiane Jardim</b><span>Oftalmologista</span></div></div>
 <blockquote>
