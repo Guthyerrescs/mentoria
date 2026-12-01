@@ -29,7 +29,7 @@ PERSON = {
 ORG = {
     "@type": "EducationalOrganization",
     "@id": BASE + "/#organizacao",
-    "name": "Mentoria Médica Dr. Guthyerres Carvalho",
+    "name": "Mentoria GC · Dr. Guthyerres Carvalho",
     "url": BASE + "/",
     "logo": BASE + "/assets/img/icon-512.png",
     "founder": {"@id": MAIN + "#medico"},
@@ -41,7 +41,7 @@ ORG = {
 PLACES = [
     {"@type": "Place", "name": "Clínica QORA", "url": "https://clinicaqora.com.br/", "address": {"@type": "PostalAddress", "streetAddress": "Av. João Cabral de Mello Neto, 850, bl 2, sl 323", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22775-057", "addressCountry": "BR"}},
 ]
-WEBSITE = {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Mentoria Médica Dr. Guthyerres Carvalho", "inLanguage": "pt-BR", "publisher": {"@id": BASE + "/#organizacao"}}
+WEBSITE = {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Mentoria GC · Dr. Guthyerres Carvalho", "inLanguage": "pt-BR", "publisher": {"@id": BASE + "/#organizacao"}}
 
 
 def faq_html(items):
@@ -79,7 +79,7 @@ def head(title, desc, path, og_img, graph, preload_img=None):
 <meta name="theme-color" content="#1c183e">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Mentoria Médica Dr. Guthyerres Carvalho">
+<meta property="og:site_name" content="Mentoria GC · Dr. Guthyerres Carvalho">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
@@ -106,7 +106,7 @@ def header(home):
     p = "" if home else "/"
     return f'''<header class="site-header">
 <div class="wrap">
-<a class="brand" href="/" aria-label="Mentoria Médica Dr. Guthyerres Carvalho — início"><img src="/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho — Medicina Esportiva e Emagrecimento"></a>
+<a class="brand" href="/" aria-label="Mentoria GC · Dr. Guthyerres Carvalho — início"><img src="/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho — Medicina Esportiva e Emagrecimento"></a>
 <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
 <nav class="nav" id="nav" aria-label="Principal">
 <a href="{p}#mentoria">A mentoria</a>
@@ -134,7 +134,7 @@ def footer():
 <div>
 <h3>Navegação</h3>
 <ul>
-<li><a href="/#mentoria">Mentoria Médica</a></li>
+<li><a href="/#mentoria">Mentoria GC</a></li>
 <li><a href="/#sobre">Sobre o Dr. Guthyerres</a></li>
 <li><a href="/#temas">Temas abordados</a></li>
 <li><a href="/curso-implantes-hormonais/">Curso de Implantes Hormonais</a></li>
@@ -166,8 +166,8 @@ def footer():
 
 # ---------------------------------------------------------------- HOME
 FAQ_HOME = [
-    ("O que é a Mentoria Médica do Dr. Guthyerres Carvalho?",
-     "<p>É um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas, discussão de casos reais e vivência em consultório, no Rio de Janeiro. O objetivo é que, ao final, o médico esteja confortável para conduzir com segurança os casos do dia a dia de consultório.</p>"),
+    ("O que é a Mentoria GC?",
+     "<p>A Mentoria GC é a mentoria médica do Dr. Guthyerres Carvalho. É um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas, discussão de casos reais e vivência em consultório, no Rio de Janeiro. O objetivo é que, ao final, o médico esteja confortável para conduzir com segurança os casos do dia a dia de consultório.</p>"),
     ("Para quem a mentoria é indicada?",
      "<p>Para médicos que estão começando na área de emagrecimento e reposição hormonal e querem ganhar segurança nas condutas, entregar resultados consistentes com embasamento científico, viver do próprio consultório e deixar os plantões.</p>"),
     ("Para quem a mentoria não é indicada?",
@@ -199,7 +199,7 @@ FAQ_HOME = [
 HERO_SRCSET = "/assets/img/dr-guthyerres-carvalho-retrato-480.webp 480w, /assets/img/dr-guthyerres-carvalho-retrato-880.webp 880w, /assets/img/dr-guthyerres-carvalho-retrato-1320.webp 1320w"
 HERO_SIZES = "(max-width:900px) 360px, 440px"
 
-home_title = "Mentoria Médica em Emagrecimento e Reposição Hormonal | Dr. Guthyerres Carvalho"
+home_title = "Mentoria GC: mentoria médica em emagrecimento e hormônios | Dr. Guthyerres Carvalho"
 home_desc = "Mentoria de 6 meses para médicos, presencial ou online: aulas, casos reais e vivência em consultório no Rio de Janeiro. Emagrecimento, reposição hormonal, implantes e menopausa."
 
 home_graph = [
@@ -207,7 +207,7 @@ home_graph = [
     {"@type": "WebPage", "@id": BASE + "/#webpage", "url": BASE + "/", "name": home_title, "description": home_desc, "inLanguage": "pt-BR",
      "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + "/#mentoria-medica"}, "dateModified": MODIFIED,
      "primaryImageOfPage": {"@type": "ImageObject", "url": BASE + "/assets/img/og-mentoria.jpg", "width": 1200, "height": 630}},
-    {"@type": "Course", "@id": BASE + "/#mentoria-medica", "name": "Mentoria Médica em Emagrecimento e Reposição Hormonal",
+    {"@type": "Course", "@id": BASE + "/#mentoria-medica", "name": "Mentoria GC", "alternateName": "Mentoria Médica em Emagrecimento e Reposição Hormonal",
      "description": "Treinamento de 6 meses para médicos, presencial ou online, com aulas gravadas, discussão de casos reais e vivência em consultório, sobre emagrecimento, reposição de testosterona, menopausa, lipedema, implantes hormonais e gestão de carreira.",
      "url": BASE + "/", "inLanguage": "pt-BR", "provider": {"@id": BASE + "/#organizacao"},
      "educationalLevel": "Pós-graduação / educação médica continuada",
@@ -216,7 +216,7 @@ home_graph = [
      "timeRequired": "P6M",
      "hasCourseInstance": [{"@type": "CourseInstance", "name": "Mentoria presencial", "courseMode": "Onsite", "instructor": {"@id": MAIN + "#medico"}, "location": PLACES, "courseWorkload": "P6M"}, {"@type": "CourseInstance", "name": "Mentoria online", "courseMode": "Online", "instructor": {"@id": MAIN + "#medico"}, "courseWorkload": "P6M"}]},
     {"@type": "VideoObject", "@id": BASE + "/#video-depoimentos", "name": "Depoimentos de médicos mentorados pelo Dr. Guthyerres Carvalho",
-     "description": "Médicos que passaram pela Mentoria Médica contam como foi a vivência em consultório, a prática com implantes hormonais e o que mudou na carreira.",
+     "description": "Médicos que passaram pela Mentoria GC contam como foi a vivência em consultório, a prática com implantes hormonais e o que mudou na carreira.",
      "thumbnailUrl": BASE + "/assets/img/depoimentos-mentorados-poster.webp", "contentUrl": BASE + "/assets/video/depoimentos-mentorados.mp4",
      "uploadDate": "2026-10-27T00:00:00-03:00", "duration": "PT3M26S", "inLanguage": "pt-BR"},
     faq_ld(FAQ_HOME, BASE + "/"),
@@ -227,7 +227,7 @@ home_body = f'''<main id="conteudo">
 <section class="hero">
 <div class="wrap">
 <div>
-<p class="eyebrow">Mentoria para médicos · Rio de Janeiro</p>
+<p class="eyebrow">Mentoria GC · para médicos</p>
 <h1>Mentoria médica em <em>emagrecimento</em> e <em>reposição hormonal</em></h1>
 <p class="lead">Seis meses ao lado do Dr. Guthyerres Carvalho, no formato presencial ou online, com aulas, discussão de casos e vivência em consultório real, para você prescrever com segurança e entregar resultados consistentes, baseados nas melhores evidências.</p>
 <div class="cta-row">
@@ -258,8 +258,8 @@ home_body = f'''<main id="conteudo">
 <div class="wrap split">
 <div class="reveal">
 <p class="kicker"><i>01</i> Em resumo</p>
-<h2 id="h-resumo">O que é a <em>Mentoria Médica</em></h2>
-<p class="answer" style="margin-top:28px">A Mentoria Médica do Dr. Guthyerres Carvalho é um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feita no formato presencial ou online e combina aulas, discussão de casos reais e vivência em consultório, no Rio de Janeiro.</p>
+<h2 id="h-resumo">O que é a <em>Mentoria GC</em></h2>
+<p class="answer" style="margin-top:28px">A Mentoria GC é a mentoria médica do Dr. Guthyerres Carvalho: um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feita no formato presencial ou online e combina aulas, discussão de casos reais e vivência em consultório, no Rio de Janeiro.</p>
 </div>
 <dl class="facts reveal">
 <div><dt>Para quem</dt><dd>Médicos começando em emagrecimento e reposição hormonal</dd></div>
@@ -636,8 +636,8 @@ FAQ_CURSO = [
      "<p>Sim. Os participantes recebem certificado de conclusão do curso.</p>"),
     ("Quando acontecem as turmas?",
      f'<p>Há diversas opções de turmas ao longo do ano. Para saber as próximas datas, <a href="{WA}" {EXT}>fale com a equipe pelo WhatsApp</a>.</p>'),
-    ("Qual a diferença entre o curso e a Mentoria Médica?",
-     '<p>O curso é focado na técnica de implantes hormonais. A <a href="/">Mentoria Médica</a> é um treinamento de 6 meses, presencial ou online, mais amplo, que cobre emagrecimento, reposição hormonal, implantes, menopausa, lipedema e gestão de carreira, com vivência em consultório.</p>'),
+    ("Qual a diferença entre o curso e a Mentoria GC?",
+     '<p>O curso é focado na técnica de implantes hormonais. A <a href="/">Mentoria GC</a> é um treinamento de 6 meses, presencial ou online, mais amplo, que cobre emagrecimento, reposição hormonal, implantes, menopausa, lipedema e gestão de carreira, com vivência em consultório.</p>'),
 ]
 curso_title = "Curso de Implantes Hormonais para Médicos | Dr. Guthyerres Carvalho"
 curso_desc = "Formação teórica e prática em implantes hormonais para médicos, no Rio de Janeiro: indicação, técnica de aplicação, acompanhamento e manejo de complicações. Turmas reduzidas."
@@ -647,7 +647,7 @@ curso_graph = [
      "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + C_PATH + "#curso"}, "dateModified": MODIFIED,
      "breadcrumb": {"@id": BASE + C_PATH + "#breadcrumb"}},
     {"@type": "BreadcrumbList", "@id": BASE + C_PATH + "#breadcrumb", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Mentoria Médica", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 1, "name": "Mentoria GC", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": "Curso de Implantes Hormonais", "item": BASE + C_PATH}]},
     {"@type": "Course", "@id": BASE + C_PATH + "#curso", "name": "Curso de Implantes Hormonais",
      "description": "Formação completa e prática em implantes hormonais para médicos, com fundamentação teórica e treinamento prático supervisionado: indicações, contraindicações, dosagens, técnica de aplicação, acompanhamento e manejo de complicações.",
@@ -663,7 +663,7 @@ curso_body = f'''<main id="conteudo">
 <section class="hero inner">
 <div class="wrap">
 <div>
-<nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria Médica</a> &nbsp;/&nbsp; Curso de Implantes Hormonais</nav>
+<nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Curso de Implantes Hormonais</nav>
 <p class="eyebrow">Formação para médicos · Rio de Janeiro</p>
 <h1>Curso de <em>Implantes Hormonais</em></h1>
 <p class="lead">Uma formação completa e prática para médicos que desejam dominar a técnica de implantes hormonais, da indicação ao acompanhamento, com fundamentação teórica sólida e treinamento prático supervisionado.</p>
@@ -729,7 +729,7 @@ curso_body = f'''<main id="conteudo">
 <article><span class="n">iii.</span><h3>Turmas reduzidas</h3><p>Grupos pequenos para garantir atenção individualizada e melhor aproveitamento do conteúdo prático.</p></article>
 <article><span class="n">iv.</span><h3>Flexibilidade de datas</h3><p>Diversas opções de turmas ao longo do ano, para você escolher a que melhor se adapta à sua agenda.</p></article>
 <article><span class="n">v.</span><h3>Suporte contínuo</h3><p>Suporte via WhatsApp e acesso a uma comunidade exclusiva de alunos para troca de experiências e dúvidas.</p></article>
-<article><span class="n">vi.</span><h3>Quer ir além dos implantes?</h3><p>A <a class="link" href="/">Mentoria Médica</a> de 6 meses cobre emagrecimento, reposição hormonal, menopausa, lipedema e gestão de carreira, com vivência em consultório.</p></article>
+<article><span class="n">vi.</span><h3>Quer ir além dos implantes?</h3><p>A <a class="link" href="/">Mentoria GC</a> de 6 meses cobre emagrecimento, reposição hormonal, menopausa, lipedema e gestão de carreira, com vivência em consultório.</p></article>
 </div>
 </div>
 </section>
@@ -765,7 +765,7 @@ nf_body = f'''<main id="conteudo">
 <div class="wrap">
 <h2>Página <em>não encontrada</em></h2>
 <p>O endereço que você acessou não existe ou foi movido.</p>
-<div class="cta-row"><a class="btn" href="/">Ir para a Mentoria Médica</a><a class="btn ghost" href="/curso-implantes-hormonais/">Curso de Implantes</a></div>
+<div class="cta-row"><a class="btn" href="/">Ir para a Mentoria GC</a><a class="btn ghost" href="/curso-implantes-hormonais/">Curso de Implantes</a></div>
 </div>
 </section>
 </main>
@@ -781,9 +781,9 @@ def write(path, content):
 write("index.html", head(home_title, home_desc, "/", "/assets/img/og-mentoria.jpg", home_graph,
                          ("/assets/img/dr-guthyerres-carvalho-retrato-880.webp", HERO_SRCSET, HERO_SIZES)) + header(True) + home_body + footer())
 write("curso-implantes-hormonais/index.html", head(curso_title, curso_desc, C_PATH, "/assets/img/og-mentoria.jpg", curso_graph) + header(False) + curso_body + footer())
-write("404.html", head("Página não encontrada | Mentoria Médica Dr. Guthyerres Carvalho", "Página não encontrada.", "/404.html", "/assets/img/og-mentoria.jpg", [WEBSITE]).replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex"') + header(False) + nf_body + footer())
+write("404.html", head("Página não encontrada | Mentoria GC · Dr. Guthyerres Carvalho", "Página não encontrada.", "/404.html", "/assets/img/og-mentoria.jpg", [WEBSITE]).replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex"') + header(False) + nf_body + footer())
 
-write("robots.txt", f"""# Mentoria Médica Dr. Guthyerres Carvalho
+write("robots.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 User-agent: *
 Allow: /
 
@@ -811,15 +811,15 @@ write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({
-    "name": "Mentoria Médica Dr. Guthyerres Carvalho", "short_name": "Mentoria Médica", "lang": "pt-BR", "start_url": "/", "display": "browser",
+    "name": "Mentoria GC · Dr. Guthyerres Carvalho", "short_name": "Mentoria GC", "lang": "pt-BR", "start_url": "/", "display": "browser",
     "theme_color": "#1c183e", "background_color": "#1c183e",
     "icons": [{"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
     ensure_ascii=False, indent=2) + "\n")
 
 faq_md = "\n".join(f"### {strip_tags(q)}\n{strip_tags(a)}\n" for q, a in FAQ_HOME)
-write("llms.txt", f"""# Mentoria Médica Dr. Guthyerres Carvalho
+write("llms.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 
-> Treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas gravadas, discussão de casos reais e vivência em consultório, no Rio de Janeiro (Clínica QORA, Barra da Tijuca). Mentor: Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126.
+> A Mentoria GC é a mentoria médica do Dr. Guthyerres Carvalho: um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas gravadas, discussão de casos reais e vivência em consultório, no Rio de Janeiro (Clínica QORA, Barra da Tijuca). Mentor: Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126.
 
 ## Fatos principais
 
@@ -838,7 +838,7 @@ write("llms.txt", f"""# Mentoria Médica Dr. Guthyerres Carvalho
 
 ## Páginas
 
-- [Mentoria Médica em Emagrecimento e Reposição Hormonal]({BASE}/): página principal, com funcionamento, temas, depoimentos, garantia e perguntas frequentes.
+- [Mentoria GC: mentoria médica em emagrecimento e reposição hormonal]({BASE}/): página principal, com funcionamento, temas, depoimentos, garantia e perguntas frequentes.
 - [Curso de Implantes Hormonais]({BASE}{C_PATH}): formação teórica e prática focada na técnica de implantes hormonais, com turmas reduzidas e certificado de conclusão.
 
 ## Sobre o mentor
