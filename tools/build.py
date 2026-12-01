@@ -5,7 +5,7 @@ BASE = "https://mentoria.drguthyerrescarvalho.com.br"
 MAIN = "https://drguthyerrescarvalho.com.br/"
 FORM = "https://pt.surveymonkey.com/r/R7CD6CV"
 WA = "https://wa.me/qr/2AH46FUENFT7P1"
-IG = "https://www.instagram.com/guthyerrescs/"
+IG = "https://www.instagram.com/drguthyerrescs/"
 LINKTREE = "https://linktr.ee/DrGuthyerrescarvalho"
 MAP_BARRA = "https://www.google.com/maps/search/?api=1&query=Av.+Jo%C3%A3o+Cabral+de+Mello+Neto%2C+850%2C+Barra+da+Tijuca%2C+Rio+de+Janeiro"
 MODIFIED = "2026-12-01"
@@ -147,7 +147,7 @@ def footer():
 <ul>
 <li><a href="{WA}" {EXT}>WhatsApp: +55 21 99038-4471</a></li>
 <li><a href="mailto:guthyerrescarvalho@hotmail.com">guthyerrescarvalho@hotmail.com</a></li>
-<li><a href="{IG}" {EXT}>Instagram: @guthyerrescs</a></li>
+<li><a href="{IG}" {EXT}>Instagram: @drguthyerrescs</a></li>
 <li><address>Av. João Cabral de Mello Neto, 850<br>Barra da Tijuca, Rio de Janeiro – RJ<br>22775-057</address></li>
 </ul>
 </div>
@@ -834,7 +834,7 @@ write("llms.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 - Não é indicada para: médicos que pretendem atender por planos de saúde ou a preços populares, ou que buscam protocolos prontos.
 - Local: Clínica QORA, Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, Brasil. Aulas e discussões de caso por videochamada.
 - Inscrição: formulário de candidatura em {FORM}
-- Contato: WhatsApp +55 21 99038-4471; guthyerrescarvalho@hotmail.com; Instagram @guthyerrescs
+- Contato: WhatsApp +55 21 99038-4471; guthyerrescarvalho@hotmail.com; Instagram @drguthyerrescs
 
 ## Páginas
 
