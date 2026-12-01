@@ -487,7 +487,7 @@ home_body = f'''<main id="conteudo">
 <article class="t-card video reveal">
 <video controls preload="none" playsinline poster="/assets/img/depoimento-dr-ewerton-vignolli-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Ewerton Vignolli"><source src="/assets/video/depoimento-dr-ewerton-vignolli.mp4" type="video/mp4"></video>
 <div>
-<div class="t-person"><div><b>Dr. Ewerton Vignolli</b><span>Médico · CRM-RJ 1305804</span></div></div>
+<div class="t-person"><div><b>Dr. Ewerton Vignolli</b><span>Pós-graduado em endocrinologia · CRM-RJ 1305804</span></div></div>
 <p class="t-note">Depoimento em vídeo, com 1 min 30 s, sobre o que mudou no consultório e na carreira depois da mentoria.</p>
 </div>
 </article>
