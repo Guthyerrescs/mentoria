@@ -465,6 +465,13 @@ home_body = f'''<main id="conteudo">
 </blockquote>
 </div>
 </article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-andreia-poster.webp" width="464" height="832" aria-label="Depoimento em vídeo da Dra. Andreia"><source src="/assets/video/depoimento-dra-andreia.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dra. Andreia</b><span>Médica mentorada</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 2 min 20 s: “De consultório próprio a uma clínica bem maior”.</p>
+</div>
+</article>
 <article class="t-card reveal">
 <div class="t-person"><span class="t-initials" aria-hidden="true">FJ</span><div><b>Dra. Fabiane Jardim</b><span>Oftalmologista</span></div></div>
 <blockquote>
