@@ -449,10 +449,27 @@ home_body = f'''<main id="conteudo">
 </blockquote>
 </article>
 <article class="t-card video reveal">
-<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-laila-poster.webp" width="360" height="640" aria-label="Depoimento em vídeo da Dra. Laila"><source src="/assets/video/depoimento-dra-laila.mp4" type="video/mp4"></video>
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-laila-poster.webp" width="360" height="640" aria-label="Depoimento em vídeo da Dra. Laila Rodrigues"><source src="/assets/video/depoimento-dra-laila.mp4" type="video/mp4"></video>
 <div>
-<div class="t-person"><div><b>Dra. Laila</b><span>Médica mentorada</span></div></div>
+<div class="t-person"><div><b>Dra. Laila Rodrigues</b><span>Médica · CRM-MG 93553 · Manhuaçu</span></div></div>
 <p class="t-note">Depoimento em vídeo, com 1 min 22 s, gravado no consultório em conversa com o Dr. Guthyerres.</p>
+</div>
+</article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dr-rodrigo-chambarelli-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Rodrigo Chambarelli"><source src="/assets/video/depoimento-dr-rodrigo-chambarelli.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dr. Rodrigo Chambarelli</b><span>Pós-graduado em endocrinologia · CRM-RJ 52-0125177-5</span></div></div>
+<blockquote>
+<p>“Foi um verdadeiro divisor de águas.”</p>
+<p>“Foi na mentoria que eu realmente evoluí. A prática faz toda diferença.”</p>
+</blockquote>
+</div>
+</article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-andreia-poster.webp" width="464" height="832" aria-label="Depoimento em vídeo da Dra. Andreia Maia"><source src="/assets/video/depoimento-dra-andreia.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dra. Andreia Maia</b><span>Médica · CRM-RJ 1197088 · RQE 53474</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 2 min 20 s: “De consultório próprio a uma clínica bem maior”.</p>
 </div>
 </article>
 <article class="t-card reveal">
@@ -484,8 +501,24 @@ home_body = f'''<main id="conteudo">
 <p class="t-note">Depoimento em vídeo, com 2 min 44 s, sobre a experiência na mentoria e a segurança que ela trouxe para o consultório.</p>
 </div>
 </article>
-<article class="t-card reveal">
-<div class="t-person"><span class="t-initials" aria-hidden="true">ND</span><div><b>Dra. Natasha Dutra</b><span>Pós-graduada em endocrinologia · CRM 112282-7</span></div></div>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dr-ewerton-vignolli-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Ewerton Vignolli"><source src="/assets/video/depoimento-dr-ewerton-vignolli.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dr. Ewerton Vignolli</b><span>Pós-graduado em endocrinologia · CRM-RJ 1305804</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 1 min 30 s, sobre o que mudou no consultório e na carreira depois da mentoria.</p>
+</div>
+</article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dr-vinicius-carvalho-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Vinícius Carvalho"><source src="/assets/video/depoimento-dr-vinicius-carvalho.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dr. Vinícius Carvalho</b><span>Médico · CRM 47449 · Lajeado</span></div></div>
+<p class="t-note">Depoimento em vídeo, com 1 min 30 s, de um mentorado que veio de Lajeado acompanhar o consultório no Rio de Janeiro.</p>
+</div>
+</article>
+<article class="t-card video reveal">
+<video controls preload="none" playsinline poster="/assets/img/depoimento-dra-natasha-dutra-poster.webp" width="576" height="1024" aria-label="Depoimento em vídeo da Dra. Natasha Dutra"><source src="/assets/video/depoimento-dra-natasha-dutra.mp4" type="video/mp4"></video>
+<div>
+<div class="t-person"><div><b>Dra. Natasha Dutra</b><span>Pós-graduada em endocrinologia · CRM 112282-7</span></div></div>
 <blockquote>
 <p>“Eu tinha o conhecimento, mas faltava segurança para colocar aquilo em prática.”</p>
 <p>“Quando eu comecei a mentoria, eu já sabia fazer implante, já sabia quais eram as indicações e entendia para que servia cada hormônio e como eles atuavam no corpo. Mas eu ainda não tinha segurança para, de fato, olhar para um paciente e falar: ‘É isso que esse paciente precisa. Essa é a quantidade que eu vou usar.’”</p>
@@ -496,6 +529,7 @@ home_body = f'''<main id="conteudo">
 <p>“Hoje eu sei o que estou fazendo e tenho segurança nas minhas decisões. Tanto que eu renovei a mentoria por mais seis meses. E, na prática, isso mudou muito o meu consultório. Eu indico a mentoria de olhos fechados!”</p>
 </details>
 </blockquote>
+</div>
 </article>
 <article class="t-card reveal">
 <div class="t-person"><img src="/assets/img/dra-isabella-sepulveda-240.webp" width="240" height="246" loading="lazy" alt="Dra. Isabella Sepulveda"><div><b>Dra. Isabella Sepulveda</b><span>Pós-graduada em endocrinologia</span></div></div>
