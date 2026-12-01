@@ -409,6 +409,7 @@ home_body = f'''<main id="conteudo">
 <p class="kicker">Vídeo · 3 min 26 s</p>
 <h3>Os mentorados contam, com as próprias palavras</h3>
 <p>Médicos que passaram pela mentoria falam sobre a vivência no consultório, a prática com implantes e o que mudou na rotina e na carreira depois do programa.</p>
+<p class="credits">Entre os participantes: <strong>Dra. Thais Burity</strong> (CRM-RJ 1087983) e <strong>Dr. Rodrigo Chambarelli</strong> (CRM-RJ 52-0125177-5), ambos pós-graduados em endocrinologia.</p>
 <a class="btn" href="{FORM}" {EXT}>Quero participar da mentoria</a>
 </div>
 </div>
@@ -492,7 +493,7 @@ home_body = f'''<main id="conteudo">
 </article>
 </div>
 </div>
-<p class="disclaimer">Os depoimentos refletem a experiência pessoal de cada médica. Resultados clínicos e financeiros variam conforme a dedicação e o contexto de cada profissional.</p>
+<p class="disclaimer">Os depoimentos refletem a experiência pessoal de cada médico. Resultados clínicos e financeiros variam conforme a dedicação e o contexto de cada profissional.</p>
 </div>
 </section>
 

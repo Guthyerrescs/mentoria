@@ -289,3 +289,5 @@ details.more[open] summary{display:none}
 .formats .check{margin-top:8px}
 .formats .check li{font-size:.98rem}
 .formats .check li:last-child{border-bottom:0}
+.t-feature .credits{font-size:.9rem;color:#a9a3bd}
+.t-feature .credits strong{color:#e9e4f2;font-weight:600}
