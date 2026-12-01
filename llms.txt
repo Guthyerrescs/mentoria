@@ -9,7 +9,7 @@
 - Formatos: presencial (aulas mais acompanhamento no consultório uma vez a cada duas semanas, com datas reservadas) ou online (aulas mais discussão de casos selecionados, com dias avulsos de consultório pagos à parte).
 - Aulas: gravadas na Hotmart para rever durante os 6 meses; quem entra tem acesso às aulas da turma anterior.
 - Método: sem protocolos fechados; o médico aprende a raciocinar em cima de cada caso.
-- Temas: emagrecimento, hipogonadismo e reposição de testosterona, menopausa, lipedema, implantes hormonais absorvíveis e silásticos, sarcopenia, osteoporose, estratégias dietéticas para atletas e obesidade, fitoterapia e gestão de carreira (captação de pacientes, vendas, marketing, posicionamento digital, organização fiscal).
+- Temas: emagrecimento, hipogonadismo e reposição de testosterona (TRT), menopausa, lipedema, implantes hormonais absorvíveis e silásticos, sarcopenia, osteoporose, estratégias dietéticas para atletas e obesidade, fitoterapia e gestão de carreira (captação de pacientes, vendas, marketing, posicionamento digital, organização fiscal).
 - Suporte: grupo fechado com todos os mentorados ativos, com casos e dúvidas respondidos pelo mentor.
 - Garantia: reembolso se o participante estiver acompanhando as aulas e não sentir que estão sendo úteis.
 - Não é indicada para: médicos que pretendem atender por planos de saúde ou a preços populares, ou que buscam protocolos prontos.
@@ -53,7 +53,7 @@ No Rio de Janeiro, nas unidades da Barra da Tijuca (Av. João Cabral de Mello Ne
 O médico acompanha atendimentos reais lado a lado com o Dr. Guthyerres: apenas o mentorado, o paciente e o mentor. Ele vê as condutas, a história de cada paciente, como os tratamentos e os implantes são apresentados e como a clínica funciona como um todo. Todas as prescrições e condutas ficam abertas para discussão.
 
 ### Quais temas são abordados?
-Emagrecimento, hipogonadismo e reposição de testosterona, menopausa, lipedema, implantes hormonais absorvíveis e silásticos, sarcopenia, osteoporose, estratégias dietéticas para atletas e para pacientes com obesidade, fitoterapia e gestão de carreira, que inclui captação de pacientes, vendas, marketing, posicionamento digital e organização fiscal.
+Emagrecimento, hipogonadismo e reposição de testosterona (TRT), menopausa, lipedema, implantes hormonais absorvíveis e silásticos, sarcopenia, osteoporose, estratégias dietéticas para atletas e para pacientes com obesidade, fitoterapia e gestão de carreira, que inclui captação de pacientes, vendas, marketing, posicionamento digital e organização fiscal.
 
 ### A mentoria segue protocolos prontos?
 Não. O Dr. Guthyerres não trabalha com protocolos fechados. A proposta é ensinar o médico a raciocinar em cima de cada caso e mostrar como ele conduz aquela situação.
