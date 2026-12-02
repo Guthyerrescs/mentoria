@@ -317,7 +317,7 @@ home_body = f'''<main id="conteudo">
 </div>
 
 <div class="gallery reveal">
-<figure><img src="/assets/img/mentoria-medica-turma-com-dr-guthyerres-1000.webp" srcset="/assets/img/mentoria-medica-turma-com-dr-guthyerres-560.webp 560w, /assets/img/mentoria-medica-turma-com-dr-guthyerres-1000.webp 1000w" sizes="(max-width:640px) 92vw, 560px" width="1000" height="1250" loading="lazy" alt="Dr. Guthyerres Carvalho com médicos de uma turma da mentoria"><figcaption>Dr. Guthyerres com médicos de uma das turmas da mentoria.</figcaption></figure>
+<figure><img src="/assets/img/mentoria-gc-turma-na-clinica-qora-1000.webp" srcset="/assets/img/mentoria-gc-turma-na-clinica-qora-560.webp 560w, /assets/img/mentoria-gc-turma-na-clinica-qora-1000.webp 1000w" sizes="(max-width:640px) 92vw, 560px" width="1000" height="1250" loading="lazy" alt="Dr. Guthyerres Carvalho com médicos mentorados na recepção da Clínica QORA"><figcaption>Dr. Guthyerres com mentorados na Clínica QORA.</figcaption></figure>
 <figure><img src="/assets/img/mentoria-medica-encontro-presencial-e-online-1000.webp" srcset="/assets/img/mentoria-medica-encontro-presencial-e-online-560.webp 560w, /assets/img/mentoria-medica-encontro-presencial-e-online-1000.webp 1000w" sizes="(max-width:640px) 92vw, 560px" width="1000" height="1250" loading="lazy" alt="Encontro da mentoria médica com participantes na sala e por videochamada"><figcaption>Encontro da mentoria, com participantes na sala e por videochamada.</figcaption></figure>
 </div>
 </div>
