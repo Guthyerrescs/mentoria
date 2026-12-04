@@ -506,7 +506,7 @@ home_body = f'''<main id="conteudo">
 <article class="t-card video reveal">
 <video controls preload="metadata" playsinline poster="/assets/img/depoimento-dr-vinicius-carvalho-poster.webp" width="720" height="1280" aria-label="Depoimento em vídeo do Dr. Vinícius Carvalho"><source src="/assets/video/depoimento-dr-vinicius-carvalho.mp4" type="video/mp4"></video>
 <div>
-<div class="t-person"><div><b>Dr. Vinícius Carvalho</b><span>Médico · CRM 47449 · Lajeado</span></div></div>
+<div class="t-person"><div><b>Dr. Vinícius Carvalho</b><span>Médico · CRM-RS 47449 · Lajeado</span></div></div>
 <p class="t-note">Veio de Lajeado (RS) acompanhar o dia a dia do consultório no Rio de Janeiro. Diz que a mentoria esclareceu a parte hormonal, que não aprendeu na faculdade nem na pós, e que entregou mais do que ele esperava.</p>
 </div>
 </article>
