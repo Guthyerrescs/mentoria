@@ -8,7 +8,7 @@ WA = "https://wa.me/qr/2AH46FUENFT7P1"
 IG = "https://www.instagram.com/drguthyerrescs/"
 LINKTREE = "https://linktr.ee/DrGuthyerrescarvalho"
 MAP_BARRA = "https://www.google.com/maps/search/?api=1&query=Av.+Jo%C3%A3o+Cabral+de+Mello+Neto%2C+850%2C+Barra+da+Tijuca%2C+Rio+de+Janeiro"
-MODIFIED = "2026-12-01"
+MODIFIED = "2026-12-04"
 EXT = 'target="_blank" rel="noopener"'
 
 PERSON = {
@@ -113,7 +113,6 @@ def header(home):
 <a href="{p}#sobre">O mentor</a>
 <a href="{p}#temas">Temas</a>
 <a href="{p}#depoimentos">Depoimentos</a>
-<a href="/curso-implantes-hormonais/">Curso de implantes</a>
 <a href="{p}#faq">Dúvidas</a>
 <a class="btn" href="{FORM}" {EXT}>Inscrever-se</a>
 </nav>
@@ -137,7 +136,6 @@ def footer():
 <li><a href="/#mentoria">Mentoria GC</a></li>
 <li><a href="/#sobre">Sobre o Dr. Guthyerres</a></li>
 <li><a href="/#temas">Temas abordados</a></li>
-<li><a href="/curso-implantes-hormonais/">Curso de Implantes Hormonais</a></li>
 <li><a href="/#faq">Perguntas frequentes</a></li>
 <li><a href="{MAIN}">Sou paciente (site clínico)</a></li>
 </ul>
@@ -190,8 +188,6 @@ FAQ_HOME = [
      "<p>Sim. Há um grupo fechado com todos os mentorados ativos, onde são compartilhados casos e condutas. O médico pode tirar dúvidas ali, inclusive durante um atendimento, e recebe resposta do Dr. Guthyerres e dos outros mentorados.</p>"),
     ("A mentoria tem garantia?",
      "<p>Sim. Se você estiver acompanhando as aulas e não sentir que o conteúdo está sendo útil para o seu desenvolvimento profissional, tem direito a reembolso.</p>"),
-    ("Qual a diferença entre a mentoria e o Curso de Implantes Hormonais?",
-     '<p>A mentoria é um treinamento de 6 meses, presencial ou online, que cobre emagrecimento, terapias hormonais e gestão de carreira, com vivência em consultório. O <a href="/curso-implantes-hormonais/">Curso de Implantes Hormonais</a> é uma formação focada especificamente na técnica de implantes, da indicação ao acompanhamento.</p>'),
     ("Como faço para me inscrever?",
      f'<p>A inscrição começa pelo <a href="{FORM}" {EXT}>formulário de candidatura</a>. Se preferir tirar dúvidas antes, é possível <a href="{WA}" {EXT}>agendar uma videochamada com a equipe pelo WhatsApp</a>.</p>'),
 ]
@@ -560,28 +556,10 @@ home_body = f'''<main id="conteudo">
 </div>
 </section>
 
-<section class="section alt" id="curso" aria-labelledby="h-curso">
-<div class="wrap course">
-<div class="prose reveal">
-<p class="kicker"><i>08</i> Formação complementar</p>
-<h2 id="h-curso">Curso de <em>Implantes Hormonais</em></h2>
-<p style="margin-top:24px">Uma formação completa e prática para médicos que desejam dominar a técnica de implantes hormonais, combinando fundamentação teórica com treinamento prático supervisionado: indicações, contraindicações, dosagens, técnica de aplicação e acompanhamento.</p>
-<div class="cta-row"><a class="btn ghost-dark" href="/curso-implantes-hormonais/">Conhecer o curso</a></div>
-</div>
-<ul class="check reveal">
-<li>Fundamentos da terapia hormonal e suas aplicações clínicas</li>
-<li>Técnica de implante hormonal passo a passo</li>
-<li>Avaliação clínica e laboratorial para indicação de implantes</li>
-<li>Condutas personalizadas para diferentes perfis de pacientes</li>
-<li>Gestão de possíveis complicações e efeitos adversos</li>
-</ul>
-</div>
-</section>
-
 <section class="section" id="locais" aria-labelledby="h-locais">
 <div class="wrap">
 <div class="section-head reveal">
-<p class="kicker"><i>09</i> Onde acontece</p>
+<p class="kicker"><i>08</i> Onde acontece</p>
 <h2 id="h-locais">No Rio de Janeiro <em>e online</em></h2>
 <p>A vivência em consultório acontece na <a href="https://clinicaqora.com.br/" target="_blank" rel="noopener">Clínica QORA</a>, na Barra da Tijuca. As aulas e as discussões de caso são feitas por videochamada.</p>
 </div>
@@ -590,7 +568,7 @@ home_body = f'''<main id="conteudo">
 <article><h3>Online</h3><address>Aulas e discussões de caso por videochamada, de qualquer lugar do Brasil.<br>As aulas ficam gravadas para rever.</address><a class="link" href="#formatos">Ver os dois formatos</a></article>
 </div>
 <div class="callout reveal" id="contato">
-<div><h3>Agende uma videochamada</h3><p>Quer tirar todas as dúvidas antes de se inscrever na mentoria ou no curso? Agende uma videochamada com a equipe e entenda, de forma clara e personalizada, como funciona a metodologia.</p></div>
+<div><h3>Agende uma videochamada</h3><p>Quer tirar todas as dúvidas antes de se inscrever na mentoria? Agende uma videochamada com a equipe e entenda, de forma clara e personalizada, como funciona a metodologia.</p></div>
 <a class="btn" href="{WA}" {EXT}>Agendar pelo WhatsApp</a>
 </div>
 </div>
@@ -599,7 +577,7 @@ home_body = f'''<main id="conteudo">
 <section class="section white" id="faq" aria-labelledby="h-faq">
 <div class="wrap split">
 <div class="reveal">
-<p class="kicker"><i>10</i> Dúvidas</p>
+<p class="kicker"><i>09</i> Dúvidas</p>
 <h2 id="h-faq">Perguntas <em>frequentes</em></h2>
 <p style="margin-top:20px;color:var(--muted)">Não encontrou o que procurava? <a class="link" href="{WA}" {EXT}>Fale com a equipe</a></p>
 </div>
@@ -623,149 +601,12 @@ home_body = f'''<main id="conteudo">
 </main>
 '''
 
-# ---------------------------------------------------------------- CURSO
-C_PATH = "/curso-implantes-hormonais/"
-FAQ_CURSO = [
-    ("Para quem é o Curso de Implantes Hormonais?",
-     "<p>Para médicos que desejam dominar a técnica de implantes hormonais, com foco na aplicação clínica: da indicação à aplicação e ao acompanhamento dos pacientes.</p>"),
-    ("O que se aprende no curso?",
-     "<p>Fundamentos da terapia hormonal e suas aplicações clínicas, técnica de implante passo a passo, avaliação clínica e laboratorial para indicação, condutas personalizadas para diferentes perfis de pacientes e gestão de possíveis complicações e efeitos adversos.</p>"),
-    ("O curso tem parte prática?",
-     "<p>Sim. O curso combina fundamentação teórica com treinamento prático supervisionado, em turmas reduzidas para garantir atenção individualizada.</p>"),
-    ("O curso emite certificado?",
-     "<p>Sim. Os participantes recebem certificado de conclusão do curso.</p>"),
-    ("Quando acontecem as turmas?",
-     f'<p>Há diversas opções de turmas ao longo do ano. Para saber as próximas datas, <a href="{WA}" {EXT}>fale com a equipe pelo WhatsApp</a>.</p>'),
-    ("Qual a diferença entre o curso e a Mentoria GC?",
-     '<p>O curso é focado na técnica de implantes hormonais. A <a href="/">Mentoria GC</a> é um treinamento de 6 meses, presencial ou online, mais amplo, que cobre emagrecimento, reposição hormonal, implantes, menopausa, lipedema e gestão de carreira, com vivência em consultório.</p>'),
-]
-curso_title = "Curso de Implantes Hormonais para Médicos | Dr. Guthyerres Carvalho"
-curso_desc = "Formação teórica e prática em implantes hormonais para médicos, no Rio de Janeiro: indicação, técnica de aplicação, acompanhamento e manejo de complicações. Turmas reduzidas."
-curso_graph = [
-    WEBSITE, ORG, PERSON,
-    {"@type": "WebPage", "@id": BASE + C_PATH + "#webpage", "url": BASE + C_PATH, "name": curso_title, "description": curso_desc, "inLanguage": "pt-BR",
-     "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + C_PATH + "#curso"}, "dateModified": MODIFIED,
-     "breadcrumb": {"@id": BASE + C_PATH + "#breadcrumb"}},
-    {"@type": "BreadcrumbList", "@id": BASE + C_PATH + "#breadcrumb", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Mentoria GC", "item": BASE + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Curso de Implantes Hormonais", "item": BASE + C_PATH}]},
-    {"@type": "Course", "@id": BASE + C_PATH + "#curso", "name": "Curso de Implantes Hormonais",
-     "description": "Formação completa e prática em implantes hormonais para médicos, com fundamentação teórica e treinamento prático supervisionado: indicações, contraindicações, dosagens, técnica de aplicação, acompanhamento e manejo de complicações.",
-     "url": BASE + C_PATH, "inLanguage": "pt-BR", "provider": {"@id": BASE + "/#organizacao"},
-     "audience": {"@type": "EducationalAudience", "educationalRole": "Médicos"},
-     "educationalCredentialAwarded": "Certificado de conclusão",
-     "teaches": ["Fundamentos da terapia hormonal", "Técnica de implante hormonal", "Avaliação clínica e laboratorial para indicação de implantes", "Condutas personalizadas", "Manejo de complicações e efeitos adversos"],
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Onsite", "instructor": {"@id": MAIN + "#medico"}, "location": PLACES}},
-    faq_ld(FAQ_CURSO, BASE + C_PATH),
-]
-curso_body = f'''<main id="conteudo">
-
-<section class="hero inner">
-<div class="wrap">
-<div>
-<nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Curso de Implantes Hormonais</nav>
-<p class="eyebrow">Formação para médicos · Rio de Janeiro</p>
-<h1>Curso de <em>Implantes Hormonais</em></h1>
-<p class="lead">Uma formação completa e prática para médicos que desejam dominar a técnica de implantes hormonais, da indicação ao acompanhamento, com fundamentação teórica sólida e treinamento prático supervisionado.</p>
-<div class="cta-row">
-<a class="btn" href="{LINKTREE}" {EXT}>Inscrever-se no curso</a>
-<a class="btn ghost" href="{WA}" {EXT}>Tirar dúvidas no WhatsApp</a>
-</div>
-<p class="byline">Com <strong>Dr. Guthyerres Carvalho Santos</strong> · CRM-RJ&nbsp;01070126</p>
-</div>
-</div>
-</section>
-
-<div class="strip">
-<div class="wrap">
-<ul>
-<li><b>Teoria e prática</b>treinamento supervisionado</li>
-<li><b>Turmas reduzidas</b>atenção individualizada</li>
-<li><b>Certificado</b>de conclusão do curso</li>
-<li><b>Suporte contínuo</b>WhatsApp e comunidade de alunos</li>
-</ul>
-</div>
-</div>
-
-<section class="section white" aria-labelledby="h-o-curso">
-<div class="wrap split">
-<div class="reveal">
-<p class="kicker"><i>01</i> Em resumo</p>
-<h2 id="h-o-curso">O que é o <em>curso</em></h2>
-<p class="answer" style="margin-top:28px">O Curso de Implantes Hormonais do Dr. Guthyerres Carvalho ensina médicos a indicar, aplicar e acompanhar implantes hormonais com segurança, combinando aulas teóricas e treinamento prático supervisionado em turmas reduzidas.</p>
-</div>
-<div class="prose reveal">
-<p>Os participantes aprendem desde os princípios básicos da terapia hormonal até as técnicas mais avançadas de implantes, incluindo indicações, contraindicações, dosagens, técnicas de aplicação e acompanhamento dos pacientes.</p>
-<p>O curso também aborda a gestão de possíveis complicações e estratégias para otimização de resultados, sempre com foco na aplicação clínica.</p>
-</div>
-</div>
-</section>
-
-<section class="section dark" aria-labelledby="h-aprender">
-<div class="wrap course">
-<div class="reveal">
-<p class="kicker"><i>02</i> Conteúdo</p>
-<h2 id="h-aprender">O que você <em>vai aprender</em></h2>
-</div>
-<ul class="check reveal">
-<li>Fundamentos da terapia hormonal e suas aplicações clínicas</li>
-<li>Técnica de implante hormonal passo a passo</li>
-<li>Avaliação clínica e laboratorial para indicação de implantes</li>
-<li>Condutas personalizadas para diferentes perfis de pacientes</li>
-<li>Gestão de possíveis complicações e efeitos adversos</li>
-</ul>
-</div>
-</section>
-
-<section class="section" aria-labelledby="h-diferenciais">
-<div class="wrap">
-<div class="section-head reveal">
-<p class="kicker"><i>03</i> Diferenciais</p>
-<h2 id="h-diferenciais">Por que fazer <em>este curso</em></h2>
-</div>
-<div class="features reveal">
-<article><span class="n">i.</span><h3>Material didático completo</h3><p>Acesso a apostilas, vídeos e materiais de referência exclusivos para consulta durante e após o curso.</p></article>
-<article><span class="n">ii.</span><h3>Certificado de conclusão</h3><p>Ao final, você recebe o certificado de conclusão do curso de implantes hormonais.</p></article>
-<article><span class="n">iii.</span><h3>Turmas reduzidas</h3><p>Grupos pequenos para garantir atenção individualizada e melhor aproveitamento do conteúdo prático.</p></article>
-<article><span class="n">iv.</span><h3>Flexibilidade de datas</h3><p>Diversas opções de turmas ao longo do ano, para você escolher a que melhor se adapta à sua agenda.</p></article>
-<article><span class="n">v.</span><h3>Suporte contínuo</h3><p>Suporte via WhatsApp e acesso a uma comunidade exclusiva de alunos para troca de experiências e dúvidas.</p></article>
-<article><span class="n">vi.</span><h3>Quer ir além dos implantes?</h3><p>A <a class="link" href="/">Mentoria GC</a> de 6 meses cobre emagrecimento, reposição hormonal, menopausa, lipedema e gestão de carreira, com vivência em consultório.</p></article>
-</div>
-</div>
-</section>
-
-<section class="section white" id="faq" aria-labelledby="h-faq">
-<div class="wrap split">
-<div class="reveal">
-<p class="kicker"><i>04</i> Dúvidas</p>
-<h2 id="h-faq">Perguntas <em>frequentes</em></h2>
-</div>
-<div class="reveal">
-{faq_html(FAQ_CURSO)}
-</div>
-</div>
-</section>
-
-<section class="final">
-<div class="wrap">
-<h2>Domine a técnica de <em>implantes hormonais</em></h2>
-<p>Garanta sua vaga em uma das próximas turmas ou fale com a equipe para tirar dúvidas.</p>
-<div class="cta-row">
-<a class="btn" href="{LINKTREE}" {EXT}>Inscrever-se no curso</a>
-<a class="btn ghost" href="/">Conhecer a mentoria</a>
-</div>
-</div>
-</section>
-
-</main>
-'''
-
 nf_body = f'''<main id="conteudo">
 <section class="final" style="min-height:70vh;display:grid;align-items:center">
 <div class="wrap">
 <h2>Página <em>não encontrada</em></h2>
 <p>O endereço que você acessou não existe ou foi movido.</p>
-<div class="cta-row"><a class="btn" href="/">Ir para a Mentoria GC</a><a class="btn ghost" href="/curso-implantes-hormonais/">Curso de Implantes</a></div>
+<div class="cta-row"><a class="btn" href="/">Ir para a Mentoria GC</a><a class="btn ghost" href="/#faq">Perguntas frequentes</a></div>
 </div>
 </section>
 </main>
@@ -780,7 +621,6 @@ def write(path, content):
 
 write("index.html", head(home_title, home_desc, "/", "/assets/img/og-mentoria.jpg", home_graph,
                          ("/assets/img/dr-guthyerres-carvalho-retrato-880.webp", HERO_SRCSET, HERO_SIZES)) + header(True) + home_body + footer())
-write("curso-implantes-hormonais/index.html", head(curso_title, curso_desc, C_PATH, "/assets/img/og-mentoria.jpg", curso_graph) + header(False) + curso_body + footer())
 write("404.html", head("Página não encontrada | Mentoria GC · Dr. Guthyerres Carvalho", "Página não encontrada.", "/404.html", "/assets/img/og-mentoria.jpg", [WEBSITE]).replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex"') + header(False) + nf_body + footer())
 
 write("robots.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
@@ -807,7 +647,6 @@ Sitemap: {BASE}/sitemap.xml
 write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{BASE}/</loc><lastmod>{MODIFIED}</lastmod></url>
-  <url><loc>{BASE}{C_PATH}</loc><lastmod>{MODIFIED}</lastmod></url>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({
@@ -839,7 +678,6 @@ write("llms.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 ## Páginas
 
 - [Mentoria GC: mentoria médica em emagrecimento e reposição hormonal]({BASE}/): página principal, com funcionamento, temas, depoimentos, garantia e perguntas frequentes.
-- [Curso de Implantes Hormonais]({BASE}{C_PATH}): formação teórica e prática focada na técnica de implantes hormonais, com turmas reduzidas e certificado de conclusão.
 
 ## Sobre o mentor
 

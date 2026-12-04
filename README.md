@@ -4,7 +4,7 @@ Site estático publicado em https://mentoria.drguthyerrescarvalho.com.br (Vercel
 
 ## Como editar
 
-As páginas (`index.html`, `curso-implantes-hormonais/index.html`, `404.html`), o `sitemap.xml`, o `robots.txt` e o `llms.txt` são gerados por `tools/build.py`. Edite o texto no script e gere de novo:
+As páginas (`index.html`, `404.html`), o `sitemap.xml`, o `robots.txt` e o `llms.txt` são gerados por `tools/build.py`. Edite o texto no script e gere de novo:
 
 ```bash
 python3 tools/build.py .

@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/curso-implantes-hormonais", "destination": "/", "permanent": true },
+    { "source": "/curso-implantes-hormonais/", "destination": "/", "permanent": true }
+  ]
+}
