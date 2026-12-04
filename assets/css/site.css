@@ -309,3 +309,5 @@ details.more[open] summary{display:none}
 .formats .check{margin-bottom:22px}
 .place-links{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0}
 .section-head p a{color:var(--gold-deep)}
+.guarantee.one{grid-template-columns:1fr;max-width:720px}
+.guarantee.one p{font-size:1.08rem}
