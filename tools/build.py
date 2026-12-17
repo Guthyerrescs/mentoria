@@ -121,7 +121,11 @@ def header(home):
 '''
 
 
-def footer():
+LEGAL_HOME = """<span>© 2026 Dr. Guthyerres Carvalho. Todos os direitos reservados.</span>
+<span>Conteúdo destinado a médicos. Não substitui consulta médica.</span>"""
+
+
+def footer(legal=LEGAL_HOME):
     return f'''<footer class="site-footer">
 <div class="wrap">
 <div class="grid">
@@ -137,6 +141,7 @@ def footer():
 <li><a href="/#sobre">Sobre o Dr. Guthyerres</a></li>
 <li><a href="/#temas">Temas abordados</a></li>
 <li><a href="/#faq">Perguntas frequentes</a></li>
+<li><a href="/politica-de-privacidade/">Política de privacidade</a></li>
 <li><a href="{MAIN}">Sou paciente (site clínico)</a></li>
 </ul>
 </div>
@@ -151,8 +156,7 @@ def footer():
 </div>
 </div>
 <div class="legal">
-<span>© 2026 Dr. Guthyerres Carvalho. Todos os direitos reservados.</span>
-<span>Conteúdo destinado a médicos. Não substitui consulta médica.</span>
+{legal}
 </div>
 </div>
 </footer>
@@ -618,8 +622,115 @@ def write(path, content):
     open(p, "w", encoding="utf-8").write(content)
 
 
+
+# ---------------------------------------------------------------- POLÍTICA DE PRIVACIDADE
+# Texto fornecido pelo responsável. Não alterar a redação sem pedido dele.
+P_PATH = "/politica-de-privacidade/"
+pol_title = "Política de privacidade | Mentoria GC · Dr. Guthyerres Carvalho"
+pol_desc = "Quais dados a Mentoria GC recebe, para que servem e como pedir para ver, corrigir ou apagar os seus, conforme a LGPD."
+pol_graph = [
+    WEBSITE, ORG,
+    {"@type": "WebPage", "@id": BASE + P_PATH + "#webpage", "url": BASE + P_PATH, "name": pol_title, "description": pol_desc, "inLanguage": "pt-BR",
+     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-16"},
+]
+WA_POL = '<a href="https://wa.me/5521990384471" target="_blank" rel="noopener">https://wa.me/5521990384471</a>'
+pol_body = f"""<main id="conteudo">
+
+<section class="hero inner">
+<div class="wrap">
+<div>
+<nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Política de privacidade</nav>
+<h1>Política de <em>privacidade</em></h1>
+<p class="byline">Última atualização: 16 de dezembro de 2026</p>
+</div>
+</div>
+</section>
+
+<section class="section white">
+<div class="wrap policy prose">
+
+<p>Esta página explica quais dados a Mentoria GC recebe, para que eles servem e como você pode pedir para ver, corrigir ou apagar os seus. Ela segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
+<p>Vale para este site, para os formulários de inscrição da masterclass e da mentoria, inclusive os preenchidos no Instagram e no Facebook, e para o nosso atendimento no WhatsApp. O atendimento a pacientes não faz parte desta política.</p>
+
+<h2>1. Quem é o responsável</h2>
+<p>A responsável pelos dados é a GCS Instituto de Educação e Treinamento Ltda (GC Educação), CNPJ 31.173.821/0001-53, empresa do Dr. Guthyerres Carvalho Santos, CRM-RJ 01070126. Endereço: Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22775-057.</p>
+<p>Para qualquer assunto sobre seus dados, fale com a equipe pelo WhatsApp +55 21 99038-4471 ({WA_POL}).</p>
+
+<h2>2. Quais dados recebemos</h2>
+<ul>
+<li>Inscrição na masterclass: nome, WhatsApp, CRM com estado e se você já trabalha com implante hormonal.</li>
+<li>Candidatura à mentoria: nome, e-mail, telefone e as demais respostas do formulário.</li>
+<li>Atendimento e grupos: seu número, seu nome e as mensagens que você troca com a equipe ou envia nos grupos de WhatsApp da mentoria.</li>
+<li>Aulas ao vivo: nome usado na sala e horários de entrada e saída.</li>
+<li>Compra: os dados da compra e a situação do pagamento, informados pela Hotmart. Não recebemos o número do seu cartão.</li>
+<li>Instagram e Facebook: interações com nossos perfis e anúncios, como assistir a um vídeo.</li>
+</ul>
+<p>Não envie dados que identifiquem pacientes nos formulários, nas mensagens ou nos grupos. Na discussão de casos, retire nome, rosto, documentos e qualquer outra informação que permita reconhecer a pessoa.</p>
+
+<h2>3. Para que usamos</h2>
+<ul>
+<li>Fazer sua inscrição, enviar o link e os lembretes da masterclass. Base legal: seu consentimento, dado ao enviar o formulário.</li>
+<li>Confirmar que você é médico. A masterclass e a mentoria são só para médicos, e podemos conferir o CRM na consulta pública dos conselhos. Base legal: legítimo interesse.</li>
+<li>Responder à sua candidatura, matricular você e entregar as aulas. Base legal: contrato e etapas anteriores a ele.</li>
+<li>Falar com você sobre a Mentoria GC e outras aulas para médicos. Base legal: consentimento ou legítimo interesse. Você pode pedir para parar a qualquer momento.</li>
+<li>Escolher quem vê nossos anúncios e medir o resultado deles. Base legal: legítimo interesse. O item 4 explica como.</li>
+<li>Cumprir obrigações fiscais e legais e nos defender em processos. Base legal: obrigação legal e exercício de direitos.</li>
+</ul>
+
+<h2>4. Anúncios no Instagram e no Facebook</h2>
+<p>Podemos enviar à Meta telefones ou e-mails de inscritos, alunos e contatos da mentoria. Esses dados são codificados antes da comparação com as contas do Instagram e do Facebook. Isso serve para três coisas: mostrar anúncios a quem já nos conhece, deixar de mostrar a quem já é aluno e encontrar pessoas com perfil parecido.</p>
+<p>Se não quiser que seu contato seja usado assim, avise pelo WhatsApp e nós o retiramos das listas. Você também pode mudar suas preferências de anúncios nas configurações do Instagram e do Facebook.</p>
+
+<h2>5. Com quem compartilhamos</h2>
+<p>Não vendemos seus dados. Eles passam pela nossa equipe e pelas empresas que usamos para trabalhar:</p>
+<ul>
+<li>Meta: anúncios, formulários no Instagram e no Facebook, e WhatsApp</li>
+<li>SurveyMonkey: formulário de candidatura</li>
+<li>Zoom: aulas ao vivo</li>
+<li>Hotmart: pagamento e acesso às aulas</li>
+<li>Vercel: hospedagem deste site</li>
+</ul>
+<p>Também podemos entregar dados a autoridades quando a lei exigir. Algumas dessas empresas guardam informações fora do Brasil. Nesses casos, a transferência segue as regras da LGPD, e cada empresa tem também a própria política de privacidade.</p>
+
+<h2>6. Por quanto tempo guardamos</h2>
+<ul>
+<li>Inscritos e candidatos que não viraram alunos: até 24 meses depois do último contato.</li>
+<li>Alunos: durante a mentoria e por até 5 anos depois, por causa de obrigações fiscais e legais.</li>
+</ul>
+<p>Se você pedir a exclusão antes, apagamos o que a lei não nos obrigar a manter.</p>
+
+<h2>7. Seus direitos</h2>
+<p>Você pode, sem custo:</p>
+<ul>
+<li>saber se temos dados seus e receber uma cópia;</li>
+<li>corrigir o que estiver errado ou desatualizado;</li>
+<li>pedir que seus dados sejam apagados, bloqueados ou anonimizados;</li>
+<li>pedir a portabilidade dos dados;</li>
+<li>saber com quem compartilhamos;</li>
+<li>retirar o consentimento, ou não dar, e saber o que muda com isso;</li>
+<li>se opor a um uso de que discorde.</li>
+</ul>
+<p>Faça o pedido pelo WhatsApp +55 21 99038-4471. Podemos pedir uma confirmação de identidade, para não entregar seus dados a outra pessoa. Respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
+
+<h2>8. Cookies</h2>
+<p>Este site não usa cookies de publicidade nem de medição de visitas. Os links para o formulário, o WhatsApp, o Instagram e a Hotmart levam a páginas de outras empresas, que podem usar cookies próprios. Se isso mudar neste site, esta página será atualizada antes.</p>
+
+<h2>9. Segurança</h2>
+<p>O acesso aos dados fica restrito a quem precisa deles para trabalhar. Nenhum sistema é totalmente imune a falhas. Se houver um incidente com risco relevante para você, avisaremos você e a ANPD, como manda a lei.</p>
+
+<h2>10. Mudanças nesta política</h2>
+<p>Quando algo mudar, atualizamos esta página e a data no topo. Se a mudança for importante, avisamos também pelos nossos canais.</p>
+
+</div>
+</section>
+
+</main>
+"""
+LEGAL_POL = "<span>© 2026 GCS Instituto de Educação e Treinamento Ltda · CNPJ 31.173.821/0001-53 · Dr. Guthyerres Carvalho Santos · CRM-RJ 01070126 · Conteúdo destinado a médicos.</span>"
+
 write("index.html", head(home_title, home_desc, "/", "/assets/img/og-mentoria.jpg", home_graph,
                          ("/assets/img/dr-guthyerres-carvalho-retrato-880.webp", HERO_SRCSET, HERO_SIZES)) + header(True) + home_body + footer())
+write("politica-de-privacidade/index.html", head(pol_title, pol_desc, P_PATH, "/assets/img/og-mentoria.jpg", pol_graph) + header(False) + pol_body + footer(LEGAL_POL))
 write("404.html", head("Página não encontrada | Mentoria GC · Dr. Guthyerres Carvalho", "Página não encontrada.", "/404.html", "/assets/img/og-mentoria.jpg", [WEBSITE]).replace('content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"', 'content="noindex"') + header(False) + nf_body + footer())
 
 write("robots.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
@@ -646,6 +757,7 @@ Sitemap: {BASE}/sitemap.xml
 write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{BASE}/</loc><lastmod>{MODIFIED}</lastmod></url>
+  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({
