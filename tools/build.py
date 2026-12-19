@@ -631,7 +631,7 @@ pol_desc = "Quais dados a Mentoria GC recebe, para que servem e como pedir para 
 pol_graph = [
     WEBSITE, ORG,
     {"@type": "WebPage", "@id": BASE + P_PATH + "#webpage", "url": BASE + P_PATH, "name": pol_title, "description": pol_desc, "inLanguage": "pt-BR",
-     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-16"},
+     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-19"},
 ]
 WA_POL = '<a href="https://wa.me/5521990384471" target="_blank" rel="noopener">https://wa.me/5521990384471</a>'
 pol_body = f"""<main id="conteudo">
@@ -641,7 +641,7 @@ pol_body = f"""<main id="conteudo">
 <div>
 <nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Política de privacidade</nav>
 <h1>Política de <em>privacidade</em></h1>
-<p class="byline">Última atualização: 16 de dezembro de 2026</p>
+<p class="byline">Última atualização: 19 de dezembro de 2026</p>
 </div>
 </div>
 </section>
@@ -658,7 +658,7 @@ pol_body = f"""<main id="conteudo">
 
 <h2>2. Quais dados recebemos</h2>
 <ul>
-<li>Inscrição na masterclass: nome, WhatsApp, CRM com estado e se você já trabalha com implante hormonal.</li>
+<li>Inscrição na masterclass: nome, WhatsApp, e-mail (quando a inscrição é feita por este site), CRM com estado e se você já trabalha com implante hormonal.</li>
 <li>Candidatura à mentoria: nome, e-mail, telefone e as demais respostas do formulário.</li>
 <li>Atendimento e grupos: seu número, seu nome e as mensagens que você troca com a equipe ou envia nos grupos de WhatsApp da mentoria.</li>
 <li>Aulas ao vivo: nome usado na sala e horários de entrada e saída.</li>
@@ -757,7 +757,7 @@ Sitemap: {BASE}/sitemap.xml
 write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{BASE}/</loc><lastmod>{MODIFIED}</lastmod></url>
-  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({

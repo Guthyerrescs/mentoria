@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inscrição na aula de casos clínicos | Mentoria GC</title>
+<meta name="description" content="Aula ao vivo e gratuita para médicos: casos clínicos de implante hormonal, quinta-feira, 14 de janeiro, às 20h.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://mentoria.drguthyerrescarvalho.com.br/assets/css/site.css">
+<style>
+.ins{background:var(--navy);color:#f1edf7;padding:clamp(36px,6vw,72px) 24px clamp(48px,8vw,88px)}
+.ins .in{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 440px;gap:clamp(32px,6vw,72px);align-items:start}
+.ins h1{font-size:clamp(2.1rem,5vw,3.3rem);color:#fff;margin-bottom:18px}
+.ins p,.ins li{color:#cfc9de}
+.ins .quando{font-family:var(--serif);font-size:1.3rem;line-height:1.4;color:#fff;margin-bottom:22px}
+.ins ul{padding-left:1.1em;margin:0 0 22px;list-style:disc}
+.ins li{margin-bottom:10px}
+.cx{background:#fff;color:#1c183e;border-radius:10px;padding:clamp(22px,4vw,32px)}
+.cx h2{font-size:1.5rem;margin-bottom:18px;color:#1c183e}
+.cx p{color:#4b4668}
+.cx label{display:block;font-weight:600;font-size:.95rem;margin-bottom:16px}
+.cx input,.cx select{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:14px;font:inherit;font-size:1rem;font-weight:400;color:#1c183e;background:#fff;border:1px solid #8f89a8;border-radius:6px}
+.cx input:focus,.cx select:focus{outline:3px solid #bc9259;outline-offset:1px}
+.cx .dois{display:grid;grid-template-columns:1fr 104px;gap:12px}
+.cx .btn{width:100%;justify-content:center;font-size:1rem;padding:18px 20px;border:0;cursor:pointer}
+.cx .nota{font-size:.88rem;margin:14px 0 0}
+.cx .nota a{color:inherit;text-decoration:underline}
+.cx .erro{color:#a3141b;font-size:.92rem;margin:0 0 12px}
+.cx [hidden]{display:none}
+#fim:focus,#fim:focus-visible{outline:none}
+@media(max-width:860px){.ins .in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="https://mentoria.drguthyerrescarvalho.com.br/" aria-label="Mentoria GC, página inicial"><img src="https://mentoria.drguthyerrescarvalho.com.br/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho"></a>
+</div></header>
+
+<main id="conteudo">
+<section class="ins"><div class="in">
+<div>
+<h1>Casos clínicos de implante hormonal, ao vivo</h1>
+<p class="quando">Quinta-feira, 14 de janeiro, às 20h, pelo Zoom</p>
+<p>O Dr. Guthyerres vai discutir casos do consultório junto com a turma da Mentoria GC. Você assiste com a gente.</p>
+<ul>
+<li>O exame de cada caso e o que ele mostra</li>
+<li>A conduta e o motivo de cada decisão</li>
+<li>O que fazer quando o resultado não sai como o esperado</li>
+</ul>
+<p>A aula é gratuita e só para médicos. No fim, ele explica como funciona a mentoria.</p>
+</div>
+
+<div class="cx">
+<form id="f" novalidate>
+<h2>Faça a sua inscrição</h2>
+<label>Nome completo<input name="nome" autocomplete="name" required></label>
+<label>E-mail<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+<div class="dois">
+<label>CRM<input name="crm" inputmode="numeric" maxlength="10" required></label>
+<label>Estado<select name="uf" required><option value=""></option></select></label>
+</div>
+<label>Você já trabalha com implante hormonal?<select name="impl" required><option value="">Escolha uma opção</option><option>Sim, já trabalho</option><option>Ainda não, mas quero começar</option><option>Não, estou só conhecendo</option></select></label>
+<p class="erro" id="erro" role="alert" hidden></p>
+<button class="btn" type="submit">Enviar pelo WhatsApp</button>
+<p class="nota">O WhatsApp abre com a mensagem pronta para a nossa equipe. É só tocar em enviar. Ao enviar, você concorda em receber mensagens sobre a aula e a Mentoria GC. Veja a <a href="https://mentoria.drguthyerrescarvalho.com.br/politica-de-privacidade/">política de privacidade</a>.</p>
+</form>
+<div id="fim" tabindex="-1" hidden>
+<h2>Agora entre no grupo da aula</h2>
+<p>Depois de enviar a mensagem no WhatsApp, entre no grupo. O link do Zoom vai sair lá.</p>
+<a class="btn" href="https://chat.whatsapp.com/GNl7a2xFPb92S5WCTRzr3g">Entrar no grupo</a>
+<p class="nota">A mensagem não abriu? <a id="de-novo" href="#">Abrir o WhatsApp de novo</a></p>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer class="site-footer"><div class="wrap"><div class="legal">
+<span>© 2026 GCS Instituto de Educação e Treinamento Ltda · CNPJ 31.173.821/0001-53</span>
+<span>Dr. Guthyerres Carvalho Santos · CRM-RJ 01070126 · Conteúdo destinado a médicos.</span>
+<span><a href="https://mentoria.drguthyerrescarvalho.com.br/politica-de-privacidade/">Política de privacidade</a></span>
+</div></div></footer>
+<script>
+(function(){
+var f=document.getElementById('f'),erro=document.getElementById('erro'),fim=document.getElementById('fim');
+'AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO'.split(' ').forEach(function(u){f.uf.add(new Option(u,u))});
+function falha(campo,msg){erro.textContent=msg;erro.hidden=false;campo.setAttribute('aria-invalid','true');campo.focus()}
+f.addEventListener('submit',function(ev){
+ev.preventDefault();erro.hidden=true;
+[].forEach.call(f.elements,function(c){c.removeAttribute('aria-invalid')});
+var nome=f.nome.value.trim(),email=f.email.value.trim(),crm=f.crm.value.replace(/\D/g,'');
+if(nome.split(/\s+/).length<2)return falha(f.nome,'Escreva o nome completo.');
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return falha(f.email,'Confira o e-mail.');
+if(crm.length<3)return falha(f.crm,'Escreva o número do CRM.');
+if(!f.uf.value)return falha(f.uf,'Escolha o estado do CRM.');
+if(!f.impl.value)return falha(f.impl,'Diga se você já trabalha com implante.');
+var msg='Olá! Quero me inscrever na aula de 14/01, às 20h.\n\nNome: '+nome+'\nE-mail: '+email+'\nCRM: '+crm+' '+f.uf.value+'\nImplante hormonal: '+f.impl.value;
+var url='https://wa.me/5521990384471?text='+encodeURIComponent(msg);
+document.getElementById('de-novo').href=url;
+f.hidden=true;fim.hidden=false;fim.focus();
+window.open(url,"_blank","noopener");
+});
+})();
+</script>
+</body>
+</html>
