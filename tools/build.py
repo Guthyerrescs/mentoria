@@ -106,7 +106,7 @@ def header(home):
     p = "" if home else "/"
     return f'''<header class="site-header">
 <div class="wrap">
-<a class="brand" href="/" aria-label="Mentoria GC · Dr. Guthyerres Carvalho — início"><img src="/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho — Medicina Esportiva e Emagrecimento"></a>
+<a class="brand" href="/" aria-label="Mentoria GC · Dr. Guthyerres Carvalho — início"><img src="/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho"></a>
 <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
 <nav class="nav" id="nav" aria-label="Principal">
 <a href="{p}#mentoria">A mentoria</a>
@@ -637,7 +637,7 @@ pol_desc = "Quais dados a Mentoria GC recebe, para que servem e como pedir para 
 pol_graph = [
     WEBSITE, ORG,
     {"@type": "WebPage", "@id": BASE + P_PATH + "#webpage", "url": BASE + P_PATH, "name": pol_title, "description": pol_desc, "inLanguage": "pt-BR",
-     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-19"},
+     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-23"},
 ]
 WA_POL = '<a href="https://wa.me/5521990384471" target="_blank" rel="noopener">https://wa.me/5521990384471</a>'
 pol_body = f"""<main id="conteudo">
@@ -647,7 +647,7 @@ pol_body = f"""<main id="conteudo">
 <div>
 <nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Política de privacidade</nav>
 <h1>Política de <em>privacidade</em></h1>
-<p class="byline">Última atualização: 19 de dezembro de 2026</p>
+<p class="byline">Última atualização: 23 de dezembro de 2026</p>
 </div>
 </div>
 </section>
@@ -666,8 +666,8 @@ pol_body = f"""<main id="conteudo">
 <ul>
 <li>Inscrição na masterclass: nome, WhatsApp, e-mail (quando a inscrição é feita por este site), CRM com estado e se você já trabalha com implante hormonal.</li>
 <li>Candidatura à mentoria: nome, e-mail, telefone e as demais respostas do formulário.</li>
-<li>Atendimento e grupos: seu número, seu nome e as mensagens que você troca com a equipe ou envia nos grupos de WhatsApp da mentoria.</li>
-<li>Aulas ao vivo: nome usado na sala e horários de entrada e saída.</li>
+<li>Atendimento e grupos: seu número, seu nome e as mensagens que você troca com a equipe ou envia nos grupos de WhatsApp da mentoria. Os outros participantes do grupo veem seu número, seu nome e sua foto.</li>
+<li>Aulas ao vivo: nome usado na sala, horários de entrada e saída e a gravação da aula, com a imagem, a voz e as mensagens de quem participar.</li>
 <li>Compra: os dados da compra e a situação do pagamento, informados pela Hotmart. Não recebemos o número do seu cartão.</li>
 <li>Instagram e Facebook: interações com nossos perfis e anúncios, como assistir a um vídeo.</li>
 </ul>
@@ -678,13 +678,14 @@ pol_body = f"""<main id="conteudo">
 <li>Fazer sua inscrição, enviar o link e os lembretes da masterclass. Base legal: seu consentimento, dado ao enviar o formulário.</li>
 <li>Confirmar que você é médico. A masterclass e a mentoria são só para médicos, e podemos conferir o CRM na consulta pública dos conselhos. Base legal: legítimo interesse.</li>
 <li>Responder à sua candidatura, matricular você e entregar as aulas. Base legal: contrato e etapas anteriores a ele.</li>
+<li>Gravar as aulas ao vivo, para quem se inscreveu poder rever. A gravação fica disponível por tempo limitado. Base legal: legítimo interesse. Se não quiser aparecer, entre com a câmera e o microfone desligados.</li>
 <li>Falar com você sobre a Mentoria GC e outras aulas para médicos. Base legal: consentimento ou legítimo interesse. Você pode pedir para parar a qualquer momento.</li>
 <li>Escolher quem vê nossos anúncios e medir o resultado deles. Base legal: legítimo interesse. O item 4 explica como.</li>
 <li>Cumprir obrigações fiscais e legais e nos defender em processos. Base legal: obrigação legal e exercício de direitos.</li>
 </ul>
 
 <h2>4. Anúncios no Instagram e no Facebook</h2>
-<p>Podemos enviar à Meta telefones ou e-mails de inscritos, alunos e contatos da mentoria. Esses dados são codificados antes da comparação com as contas do Instagram e do Facebook. Isso serve para três coisas: mostrar anúncios a quem já nos conhece, deixar de mostrar a quem já é aluno e encontrar pessoas com perfil parecido.</p>
+<p>Podemos enviar à Meta telefones ou e-mails de inscritos, alunos, contatos da mentoria e médicos que participaram de cursos e grupos em que estivemos. Esses dados são codificados antes da comparação com as contas do Instagram e do Facebook. Isso serve para três coisas: mostrar anúncios a quem já nos conhece, deixar de mostrar a quem já é aluno e encontrar pessoas com perfil parecido.</p>
 <p>Se não quiser que seu contato seja usado assim, avise pelo WhatsApp e nós o retiramos das listas. Você também pode mudar suas preferências de anúncios nas configurações do Instagram e do Facebook.</p>
 
 <h2>5. Com quem compartilhamos</h2>
@@ -695,6 +696,8 @@ pol_body = f"""<main id="conteudo">
 <li>Zoom: aulas ao vivo</li>
 <li>Hotmart: pagamento e acesso às aulas</li>
 <li>Vercel: hospedagem deste site</li>
+<li>Windsor.ai e Claude, assistente de inteligência artificial da Anthropic: leitura do resultado dos anúncios e organização da lista de inscritos</li>
+<li>Apple: cópia dos nossos arquivos de trabalho no iCloud</li>
 </ul>
 <p>Também podemos entregar dados a autoridades quando a lei exigir. Algumas dessas empresas guardam informações fora do Brasil. Nesses casos, a transferência segue as regras da LGPD, e cada empresa tem também a própria política de privacidade.</p>
 
@@ -763,7 +766,7 @@ Sitemap: {BASE}/sitemap.xml
 write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{BASE}/</loc><lastmod>{MODIFIED}</lastmod></url>
-  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({
