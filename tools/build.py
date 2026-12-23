@@ -133,7 +133,7 @@ def footer(legal=LEGAL_HOME):
 <div>
 <img src="/assets/img/logo-mentoria-gc.svg" width="458" height="60" alt="Mentoria GC" loading="lazy">
 <p>Mentoria médica em emagrecimento e terapia hormonal, com prática real em consultório e condutas embasadas em fisiologia e evidências.</p>
-<p>Dr. Guthyerres Carvalho Santos · Médico · CRM-RJ 01070126</p>
+<p>Dr. Guthyerres Carvalho Santos · Médico · <span style="white-space:nowrap">CRM-RJ 01070126</span></p>
 </div>
 <div>
 <h3>Navegação</h3>
@@ -235,7 +235,7 @@ home_body = f'''<main id="conteudo">
 <a class="btn" href="{FORM}" {EXT}>Inscrever-se na mentoria</a>
 <a class="btn ghost" href="{MAIN}">Sou paciente</a>
 </div>
-<p class="byline">Com <strong>Dr. Guthyerres Carvalho Santos</strong> · Médico · CRM-RJ&nbsp;01070126</p>
+<p class="byline">Com <strong>Dr. Guthyerres Carvalho Santos · Médico · <span style="white-space:nowrap">CRM-RJ 01070126</span></strong></p>
 </div>
 <figure class="hero-figure">
 <img src="/assets/img/dr-guthyerres-carvalho-retrato-880.webp" srcset="{HERO_SRCSET}" sizes="{HERO_SIZES}" width="880" height="1100" alt="Retrato do Dr. Guthyerres Carvalho, médico e mentor" fetchpriority="high">
@@ -267,7 +267,7 @@ home_body = f'''<main id="conteudo">
 <div><dt>Duração</dt><dd>6 meses</dd></div>
 <div><dt>Formato</dt><dd>Presencial ou online, com aulas gravadas para rever</dd></div>
 <div><dt>Onde</dt><dd>Online e no consultório, no Rio de Janeiro</dd></div>
-<div><dt>Mentor</dt><dd>Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126</dd></div>
+<div><dt>Mentor</dt><dd>Dr. Guthyerres Carvalho Santos, médico, <span style="white-space:nowrap">CRM-RJ 01070126</span></dd></div>
 <div><dt>Temas</dt><dd>Emagrecimento, testosterona, menopausa, lipedema, implantes e gestão</dd></div>
 <div><dt>Suporte</dt><dd>Grupo fechado com todos os mentorados ativos</dd></div>
 <div><dt>Garantia</dt><dd>Reembolso se as aulas não forem úteis para você</dd></div>
@@ -363,7 +363,7 @@ home_body = f'''<main id="conteudo">
 <div class="prose reveal">
 <p class="kicker"><i>04</i> O mentor</p>
 <h2 id="h-sobre">Quem é o <em>Dr. Guthyerres Carvalho</em></h2>
-<span class="cred">Médico · CRM-RJ 01070126</span>
+<span class="cred">Médico · <span style="white-space:nowrap">CRM-RJ 01070126</span></span>
 <p style="margin-top:24px">Dr. Guthyerres Carvalho Santos é médico e atua com emagrecimento, tratamento hormonal, menopausa e lipedema.</p>
 <p>É reconhecido por uma abordagem ampla, que vai além dos sintomas e considera a história de vida e os aspectos metabólicos, emocionais e comportamentais de cada paciente. Mantém formação continuada, com participação em programas internacionais, incluindo curso de educação médica continuada da Harvard Medical School.</p>
 <p>Hoje, cerca de 60% a 70% dos seus atendimentos são de mulheres na menopausa, e grande parte dos seus pacientes, homens e mulheres, usa implantes hormonais há bastante tempo. Com prática baseada em evidências, acompanha centenas de pacientes e recebe e treina médicos que desejam aprofundar seus conhecimentos em performance, hormônios e emagrecimento. Com suas estratégias de mentoria, já ajudou outros médicos a chegarem aos 100 mil de faturamento pela primeira vez.</p>
@@ -660,7 +660,7 @@ pol_body = f"""<main id="conteudo">
 <p>Vale para este site, para os formulários de inscrição da masterclass e da mentoria, inclusive os preenchidos no Instagram e no Facebook, e para o nosso atendimento no WhatsApp. O atendimento a pacientes não faz parte desta política.</p>
 
 <h2>1. Quem é o responsável</h2>
-<p>A responsável pelos dados é a GCS Instituto de Educação e Treinamento Ltda (GC Educação), CNPJ 31.173.821/0001-53, empresa do Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126. Endereço: Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22775-057.</p>
+<p>A responsável pelos dados é a GCS Instituto de Educação e Treinamento Ltda (GC Educação), CNPJ 31.173.821/0001-53, empresa do Dr. Guthyerres Carvalho Santos, médico, <span style="white-space:nowrap">CRM-RJ 01070126</span>. Endereço: Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22775-057.</p>
 <p>Para qualquer assunto sobre seus dados, fale com a equipe pelo WhatsApp +55 21 99038-4471 ({WA_POL}).</p>
 
 <h2>2. Quais dados recebemos</h2>
@@ -736,7 +736,7 @@ pol_body = f"""<main id="conteudo">
 
 </main>
 """
-LEGAL_POL = "<span>© 2026 GCS Instituto de Educação e Treinamento Ltda · CNPJ 31.173.821/0001-53 · Dr. Guthyerres Carvalho Santos · Médico · CRM-RJ 01070126 · Conteúdo destinado a médicos.</span>"
+LEGAL_POL = "<span>© 2026 GCS Instituto de Educação e Treinamento Ltda · CNPJ 31.173.821/0001-53 · Dr. Guthyerres Carvalho Santos · Médico · <span style=\"white-space:nowrap\">CRM-RJ 01070126</span> · Conteúdo destinado a médicos.</span>"
 
 write("index.html", head(home_title, home_desc, "/", "/assets/img/og-mentoria.jpg", home_graph,
                          ("/assets/img/dr-guthyerres-carvalho-retrato-880.webp", HERO_SRCSET, HERO_SIZES)) + header(True) + home_body + footer())
