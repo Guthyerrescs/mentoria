@@ -4,11 +4,11 @@ OUT = sys.argv[1]
 BASE = "https://mentoria.drguthyerrescarvalho.com.br"
 MAIN = "https://drguthyerrescarvalho.com.br/"
 FORM = "https://pt.surveymonkey.com/r/R7CD6CV"
-WA = "https://wa.me/qr/2AH46FUENFT7P1"
+WA = "https://wa.me/5521990384471"
 IG = "https://www.instagram.com/drguthyerrescs/"
 LINKTREE = "https://linktr.ee/DrGuthyerrescarvalho"
 MAP_BARRA = "https://www.google.com/maps/search/?api=1&query=Av.+Jo%C3%A3o+Cabral+de+Mello+Neto%2C+850%2C+Barra+da+Tijuca%2C+Rio+de+Janeiro"
-MODIFIED = "2026-12-04"
+MODIFIED = "2026-12-23"
 EXT = 'target="_blank" rel="noopener"'
 
 PERSON = {
@@ -18,11 +18,11 @@ PERSON = {
     "alternateName": "Dr. Guthyerres Carvalho",
     "honorificPrefix": "Dr.",
     "jobTitle": "Médico",
-    "description": "Médico com formação em Medicina Esportiva e atuação em emagrecimento, reposição hormonal, menopausa e lipedema. Mentor de médicos nessas áreas.",
+    "description": "Médico. Atua com emagrecimento, reposição hormonal, menopausa e lipedema. Mentor de médicos nessas áreas.",
     "url": MAIN,
     "image": BASE + "/assets/img/dr-guthyerres-carvalho-retrato-1320.webp",
     "identifier": {"@type": "PropertyValue", "propertyID": "CRM-RJ", "value": "01070126"},
-    "knowsAbout": ["Emagrecimento", "Reposição hormonal", "Menopausa", "Lipedema", "Implantes hormonais", "Medicina esportiva", "Mentoria médica"],
+    "knowsAbout": ["Emagrecimento", "Reposição hormonal", "Menopausa", "Lipedema", "Implantes hormonais", "Mentoria médica"],
     "knowsLanguage": "pt-BR",
     "sameAs": [IG, "https://clinicaqora.com.br/", BASE + "/"],
 }
@@ -31,7 +31,7 @@ ORG = {
     "@id": BASE + "/#organizacao",
     "name": "Mentoria GC · Dr. Guthyerres Carvalho",
     "url": BASE + "/",
-    "logo": BASE + "/assets/img/icon-512.png",
+    "logo": BASE + "/assets/img/icon-512.png?v=2",
     "founder": {"@id": MAIN + "#medico"},
     "email": "guthyerrescarvalho@hotmail.com",
     "telephone": "+55-21-99038-4471",
@@ -76,22 +76,23 @@ def head(title, desc, path, og_img, graph, preload_img=None):
 <meta name="author" content="Dr. Guthyerres Carvalho Santos">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="{url}">
-<meta name="theme-color" content="#1c183e">
+<meta name="theme-color" content="#06003a">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mentoria GC · Dr. Guthyerres Carvalho">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}{og_img}">
+<meta property="og:image" content="{BASE}{og_img}?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="twitter:image" content="{BASE}{og_img}?v=2">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 {pre}
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>document.documentElement.className='js'</script>
@@ -106,7 +107,7 @@ def header(home):
     p = "" if home else "/"
     return f'''<header class="site-header">
 <div class="wrap">
-<a class="brand" href="/" aria-label="Mentoria GC · Dr. Guthyerres Carvalho — início"><img src="/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho"></a>
+<a class="brand" href="/" aria-label="Mentoria GC · Dr. Guthyerres Carvalho — início"><img src="/assets/img/logo-mentoria-gc.svg" width="458" height="60" alt="Mentoria GC"></a>
 <button class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
 <nav class="nav" id="nav" aria-label="Principal">
 <a href="{p}#mentoria">A mentoria</a>
@@ -130,9 +131,9 @@ def footer(legal=LEGAL_HOME):
 <div class="wrap">
 <div class="grid">
 <div>
-<img src="/assets/img/logo-dr-guthyerres-carvalho.webp" width="560" height="175" alt="Dr. Guthyerres Carvalho" loading="lazy">
+<img src="/assets/img/logo-mentoria-gc.svg" width="458" height="60" alt="Mentoria GC" loading="lazy">
 <p>Mentoria médica em emagrecimento e terapia hormonal, com prática real em consultório e condutas embasadas em fisiologia e evidências.</p>
-<p>Dr. Guthyerres Carvalho Santos · CRM-RJ 01070126</p>
+<p>Dr. Guthyerres Carvalho Santos · Médico · CRM-RJ 01070126</p>
 </div>
 <div>
 <h3>Navegação</h3>
@@ -210,7 +211,7 @@ home_graph = [
     {"@type": "Course", "@id": BASE + "/#mentoria-medica", "name": "Mentoria GC", "alternateName": "Mentoria Médica em Emagrecimento e Reposição Hormonal",
      "description": "Treinamento de 6 meses para médicos, presencial ou online, com aulas gravadas, discussão de casos reais e vivência em consultório, sobre emagrecimento, reposição de testosterona, menopausa, lipedema, implantes hormonais e gestão de carreira.",
      "url": BASE + "/", "inLanguage": "pt-BR", "provider": {"@id": BASE + "/#organizacao"},
-     "educationalLevel": "Pós-graduação / educação médica continuada",
+     "educationalLevel": "Educação médica continuada",
      "audience": {"@type": "EducationalAudience", "educationalRole": "Médicos"},
      "teaches": ["Emagrecimento", "Hipogonadismo e reposição de testosterona", "Menopausa", "Lipedema", "Implantes hormonais absorvíveis e silásticos", "Sarcopenia", "Osteoporose", "Estratégias dietéticas para atletas e obesidade", "Fitoterapia", "Gestão de carreira e consultório médico"],
      "timeRequired": "P6M",
@@ -234,7 +235,7 @@ home_body = f'''<main id="conteudo">
 <a class="btn" href="{FORM}" {EXT}>Inscrever-se na mentoria</a>
 <a class="btn ghost" href="{MAIN}">Sou paciente</a>
 </div>
-<p class="byline">Com <strong>Dr. Guthyerres Carvalho Santos</strong> · CRM-RJ&nbsp;01070126</p>
+<p class="byline">Com <strong>Dr. Guthyerres Carvalho Santos</strong> · Médico · CRM-RJ&nbsp;01070126</p>
 </div>
 <figure class="hero-figure">
 <img src="/assets/img/dr-guthyerres-carvalho-retrato-880.webp" srcset="{HERO_SRCSET}" sizes="{HERO_SIZES}" width="880" height="1100" alt="Retrato do Dr. Guthyerres Carvalho, médico e mentor" fetchpriority="high">
@@ -266,7 +267,7 @@ home_body = f'''<main id="conteudo">
 <div><dt>Duração</dt><dd>6 meses</dd></div>
 <div><dt>Formato</dt><dd>Presencial ou online, com aulas gravadas para rever</dd></div>
 <div><dt>Onde</dt><dd>Online e no consultório, no Rio de Janeiro</dd></div>
-<div><dt>Mentor</dt><dd>Dr. Guthyerres Carvalho Santos, CRM-RJ 01070126</dd></div>
+<div><dt>Mentor</dt><dd>Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126</dd></div>
 <div><dt>Temas</dt><dd>Emagrecimento, testosterona, menopausa, lipedema, implantes e gestão</dd></div>
 <div><dt>Suporte</dt><dd>Grupo fechado com todos os mentorados ativos</dd></div>
 <div><dt>Garantia</dt><dd>Reembolso se as aulas não forem úteis para você</dd></div>
@@ -363,11 +364,11 @@ home_body = f'''<main id="conteudo">
 <p class="kicker"><i>04</i> O mentor</p>
 <h2 id="h-sobre">Quem é o <em>Dr. Guthyerres Carvalho</em></h2>
 <span class="cred">Médico · CRM-RJ 01070126</span>
-<p style="margin-top:24px">Dr. Guthyerres Carvalho Santos é médico com formação em Medicina Esportiva e atuação nas áreas de emagrecimento, tratamento hormonal, menopausa e lipedema.</p>
+<p style="margin-top:24px">Dr. Guthyerres Carvalho Santos é médico e atua com emagrecimento, tratamento hormonal, menopausa e lipedema.</p>
 <p>É reconhecido por uma abordagem ampla, que vai além dos sintomas e considera a história de vida e os aspectos metabólicos, emocionais e comportamentais de cada paciente. Mantém formação continuada, com participação em programas internacionais, incluindo curso de educação médica continuada da Harvard Medical School.</p>
 <p>Hoje, cerca de 60% a 70% dos seus atendimentos são de mulheres na menopausa, e grande parte dos seus pacientes, homens e mulheres, usa implantes hormonais há bastante tempo. Com prática baseada em evidências, acompanha centenas de pacientes e recebe e treina médicos que desejam aprofundar seus conhecimentos em performance, hormônios e emagrecimento. Com suas estratégias de mentoria, já ajudou outros médicos a chegarem aos 100 mil de faturamento pela primeira vez.</p>
-<ul class="chips" aria-label="Áreas de atuação">
-<li>Emagrecimento</li><li>Reposição hormonal</li><li>Lipedema</li><li>Medicina esportiva</li><li>Menopausa</li><li>Qualidade de vida</li>
+<ul class="chips" aria-label="Assuntos do consultório">
+<li>Emagrecimento</li><li>Reposição hormonal</li><li>Lipedema</li><li>Menopausa</li><li>Qualidade de vida</li>
 </ul>
 <div class="cta-row"><a class="btn dark" href="{FORM}" {EXT}>Quero participar da mentoria</a></div>
 </div>
@@ -659,7 +660,7 @@ pol_body = f"""<main id="conteudo">
 <p>Vale para este site, para os formulários de inscrição da masterclass e da mentoria, inclusive os preenchidos no Instagram e no Facebook, e para o nosso atendimento no WhatsApp. O atendimento a pacientes não faz parte desta política.</p>
 
 <h2>1. Quem é o responsável</h2>
-<p>A responsável pelos dados é a GCS Instituto de Educação e Treinamento Ltda (GC Educação), CNPJ 31.173.821/0001-53, empresa do Dr. Guthyerres Carvalho Santos, CRM-RJ 01070126. Endereço: Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22775-057.</p>
+<p>A responsável pelos dados é a GCS Instituto de Educação e Treinamento Ltda (GC Educação), CNPJ 31.173.821/0001-53, empresa do Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126. Endereço: Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22775-057.</p>
 <p>Para qualquer assunto sobre seus dados, fale com a equipe pelo WhatsApp +55 21 99038-4471 ({WA_POL}).</p>
 
 <h2>2. Quais dados recebemos</h2>
@@ -719,7 +720,7 @@ pol_body = f"""<main id="conteudo">
 <li>retirar o consentimento, ou não dar, e saber o que muda com isso;</li>
 <li>se opor a um uso de que discorde.</li>
 </ul>
-<p>Faça o pedido pelo WhatsApp +55 21 99038-4471. Podemos pedir uma confirmação de identidade, para não entregar seus dados a outra pessoa. Respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
+<p>Faça o pedido pelo WhatsApp +55 21 99038-4471. Podemos pedir uma confirmação de identidade, para não entregar seus dados a outra pessoa. Respondemos em até 15 dias. Você também pode reclamar à Agência Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
 
 <h2>8. Cookies</h2>
 <p>Este site não usa cookies de publicidade nem de medição de visitas. Os links para o formulário, o WhatsApp, o Instagram e a Hotmart levam a páginas de outras empresas, que podem usar cookies próprios. Se isso mudar neste site, esta página será atualizada antes.</p>
@@ -735,7 +736,7 @@ pol_body = f"""<main id="conteudo">
 
 </main>
 """
-LEGAL_POL = "<span>© 2026 GCS Instituto de Educação e Treinamento Ltda · CNPJ 31.173.821/0001-53 · Dr. Guthyerres Carvalho Santos · CRM-RJ 01070126 · Conteúdo destinado a médicos.</span>"
+LEGAL_POL = "<span>© 2026 GCS Instituto de Educação e Treinamento Ltda · CNPJ 31.173.821/0001-53 · Dr. Guthyerres Carvalho Santos · Médico · CRM-RJ 01070126 · Conteúdo destinado a médicos.</span>"
 
 write("index.html", head(home_title, home_desc, "/", "/assets/img/og-mentoria.jpg", home_graph,
                          ("/assets/img/dr-guthyerres-carvalho-retrato-880.webp", HERO_SRCSET, HERO_SIZES)) + header(True) + home_body + footer())
@@ -771,8 +772,8 @@ write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 """)
 write("site.webmanifest", json.dumps({
     "name": "Mentoria GC · Dr. Guthyerres Carvalho", "short_name": "Mentoria GC", "lang": "pt-BR", "start_url": "/", "display": "browser",
-    "theme_color": "#1c183e", "background_color": "#1c183e",
-    "icons": [{"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
+    "theme_color": "#06003a", "background_color": "#06003a",
+    "icons": [{"src": "/assets/img/icon-192.png?v=2", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/img/icon-512.png?v=2", "sizes": "512x512", "type": "image/png"}]},
     ensure_ascii=False, indent=2) + "\n")
 
 faq_md = "\n".join(f"### {strip_tags(q)}\n{strip_tags(a)}\n" for q, a in FAQ_HOME)
@@ -801,7 +802,7 @@ write("llms.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 
 ## Sobre o mentor
 
-Dr. Guthyerres Carvalho Santos é médico com formação em Medicina Esportiva e atuação em emagrecimento, tratamento hormonal, menopausa e lipedema. Atende na Clínica QORA, no Rio de Janeiro. Site clínico para pacientes: {MAIN}
+Dr. Guthyerres Carvalho Santos é médico e atua com emagrecimento, tratamento hormonal, menopausa e lipedema. Atende na Clínica QORA, no Rio de Janeiro. Site clínico para pacientes: {MAIN}
 
 ## Perguntas frequentes
 
