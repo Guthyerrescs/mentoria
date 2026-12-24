@@ -29,6 +29,7 @@
 .cx .btn{width:100%;justify-content:center;font-size:1rem;letter-spacing:.02em;padding:18px 16px;border:0;cursor:pointer}
 .cx .nota{font-size:.88rem;margin:14px 0 0}
 .cx .nota a{color:inherit;text-decoration:underline}
+#refazer{font:inherit;color:inherit;text-decoration:underline;background:none;border:0;padding:0;cursor:pointer}
 .cx .erro{color:#a3141b;font-size:.92rem;margin:0 0 12px}
 .cx [hidden]{display:none}
 #fim:focus,#fim:focus-visible{outline:none}
@@ -60,7 +61,7 @@
 <label>Nome completo<input name="nome" autocomplete="name" required></label>
 <label>E-mail<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
 <div class="dois">
-<label>CRM<input name="crm" inputmode="numeric" maxlength="10" required></label>
+<label>CRM<input name="crm" inputmode="numeric" maxlength="20" required></label>
 <label>Estado<select name="uf" required><option value=""></option></select></label>
 </div>
 <label>Você já trabalha com implante hormonal?<select name="impl" required><option value="">Escolha uma opção</option><option>Sim, já trabalho</option><option>Ainda não, mas quero começar</option><option>Não, estou só conhecendo</option></select></label>
@@ -73,6 +74,7 @@
 <p>Depois de enviar a mensagem no WhatsApp, entre no grupo. O link do Zoom vai sair lá.</p>
 <a class="btn" href="https://chat.whatsapp.com/GNl7a2xFPb92S5WCTRzr3g">Entrar no grupo</a>
 <p class="nota">A mensagem não abriu? <a id="de-novo" href="#">Abrir o WhatsApp de novo</a></p>
+<p class="nota">Quer mudar alguma resposta? <button type="button" id="refazer">Voltar ao formulário</button></p>
 </div>
 </div>
 </div></section>
@@ -87,6 +89,10 @@
 (function(){
 var f=document.getElementById('f'),erro=document.getElementById('erro'),fim=document.getElementById('fim');
 'AC AL AM AP BA CE DF ES GO MA MG MS MT PA PB PE PI PR RJ RN RO RR RS SC SE SP TO'.split(' ').forEach(function(u){f.uf.add(new Option(u,u))});
+function guarda(u){try{u?sessionStorage.setItem('aula-gc',u):sessionStorage.removeItem('aula-gc')}catch(e){}}
+// quem volta do WhatsApp encontra o botão do grupo, e não o formulário vazio
+try{var antes=sessionStorage.getItem('aula-gc');if(antes){history.scrollRestoration='manual';document.getElementById('de-novo').href=antes;f.hidden=true;fim.hidden=false;document.querySelector('.cx').scrollIntoView()}}catch(e){}
+document.getElementById('refazer').addEventListener('click',function(){guarda('');fim.hidden=true;f.hidden=false;f.nome.focus()});
 function falha(campo,msg){erro.textContent=msg;erro.hidden=false;campo.setAttribute('aria-invalid','true');campo.focus()}
 f.addEventListener('submit',function(ev){
 ev.preventDefault();erro.hidden=true;
@@ -101,7 +107,10 @@ var msg='Olá! Quero me inscrever na aula de 14/01, às 20h.\n\nNome: '+nome+'\n
 var url='https://wa.me/5521990384471?text='+encodeURIComponent(msg);
 document.getElementById('de-novo').href=url;
 f.hidden=true;fim.hidden=false;fim.focus();
-window.open(url,"_blank","noopener");
+guarda(url);
+// no celular (e no navegador do Instagram) abre na mesma tela; no computador, em outra aba
+var cel=/Instagram|FBA[NV]/.test(navigator.userAgent)||(window.matchMedia&&matchMedia("(pointer:coarse)").matches);
+if(cel||!window.open(url,"_blank"))location.href=url;
 });
 })();
 </script>
