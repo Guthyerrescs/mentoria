@@ -8,7 +8,7 @@ WA = "https://wa.me/5521990384471"
 IG = "https://www.instagram.com/drguthyerrescs/"
 LINKTREE = "https://linktr.ee/DrGuthyerrescarvalho"
 MAP_BARRA = "https://www.google.com/maps/search/?api=1&query=Av.+Jo%C3%A3o+Cabral+de+Mello+Neto%2C+850%2C+Barra+da+Tijuca%2C+Rio+de+Janeiro"
-MODIFIED = "2026-12-23"
+MODIFIED = "2026-12-24"
 EXT = 'target="_blank" rel="noopener"'
 
 PERSON = {
@@ -176,7 +176,7 @@ FAQ_HOME = [
     ("Para quem a mentoria não é indicada?",
      "<p>Não é indicada para médicos que pretendem atender por planos de saúde ou a preços populares, que buscam protocolos prontos ou que colocam o faturamento acima do bem-estar do paciente.</p>"),
     ("Quanto tempo dura a mentoria?",
-     "<p>A mentoria dura 6 meses. As aulas ficam gravadas na Hotmart para rever durante todo o período, e quem entra já tem acesso às aulas da turma anterior.</p>"),
+     "<p>A mentoria dura 6 meses, com aula ao vivo toda quinta, presencial no Rio ou pelo Zoom. As aulas ficam gravadas na Hotmart para rever durante todo o período, e quem entra já tem acesso às aulas da turma anterior.</p>"),
     ("A mentoria é presencial ou online?",
      "<p>Há os dois formatos. No presencial, além das aulas, o médico acompanha o Dr. Guthyerres no consultório uma vez a cada duas semanas, em datas reservadas desde o fechamento do contrato. No online, além das aulas, são discutidos os casos mais interessantes do consultório, e o médico pode agendar dias avulsos de acompanhamento presencial, pagos à parte.</p>"),
     ("Moro fora do Rio de Janeiro. Consigo fazer a mentoria?",
@@ -209,7 +209,7 @@ home_graph = [
      "isPartOf": {"@id": BASE + "/#website"}, "about": {"@id": BASE + "/#mentoria-medica"}, "dateModified": MODIFIED,
      "primaryImageOfPage": {"@type": "ImageObject", "url": BASE + "/assets/img/og-mentoria.jpg", "width": 1200, "height": 630}},
     {"@type": "Course", "@id": BASE + "/#mentoria-medica", "name": "Mentoria GC", "alternateName": "Mentoria Médica em Emagrecimento e Reposição Hormonal",
-     "description": "Treinamento de 6 meses para médicos, presencial ou online, com aulas gravadas, discussão de casos reais e vivência em consultório, sobre emagrecimento, reposição de testosterona, menopausa, lipedema, implantes hormonais e gestão de carreira.",
+     "description": "Treinamento de 6 meses para médicos, presencial ou online, com aula ao vivo toda quinta, discussão de casos reais e vivência em consultório, sobre emagrecimento, reposição de testosterona, menopausa, lipedema, implantes hormonais e gestão de carreira.",
      "url": BASE + "/", "inLanguage": "pt-BR", "provider": {"@id": BASE + "/#organizacao"},
      "educationalLevel": "Educação médica continuada",
      "audience": {"@type": "EducationalAudience", "educationalRole": "Médicos"},
@@ -265,7 +265,7 @@ home_body = f'''<main id="conteudo">
 <dl class="facts reveal">
 <div><dt>Para quem</dt><dd>Médicos começando em emagrecimento e reposição hormonal</dd></div>
 <div><dt>Duração</dt><dd>6 meses</dd></div>
-<div><dt>Formato</dt><dd>Presencial ou online, com aulas gravadas para rever</dd></div>
+<div><dt>Formato</dt><dd>Presencial ou online, com aula ao vivo toda quinta, gravada para rever</dd></div>
 <div><dt>Onde</dt><dd>Online e no consultório, no Rio de Janeiro</dd></div>
 <div><dt>Mentor</dt><dd>Dr. Guthyerres Carvalho Santos, médico, <span style="white-space:nowrap">CRM-RJ 01070126</span></dd></div>
 <div><dt>Temas</dt><dd>Emagrecimento, testosterona, menopausa, lipedema, implantes e gestão</dd></div>
@@ -293,14 +293,14 @@ home_body = f'''<main id="conteudo">
 <p>A mentoria é um treinamento de 6 meses que cobre os principais temas do consultório do Dr. Guthyerres. O objetivo é que, ao final, você esteja confortável para fazer com segurança tudo o que ele faz no dia a dia de consultório.</p>
 <p>Não há protocolos fechados. A proposta é ensinar você a raciocinar em cima de cada caso e mostrar como ele conduz aquela situação, sempre a partir da fisiologia e das evidências.</p>
 <p>No consultório, você acompanha as condutas e a história de cada paciente e vê 100% do que é feito: como os tratamentos e os implantes são apresentados, como estão evoluindo os pacientes na prática, como são os orçamentos e como a clínica funciona e gera receita como um todo.</p>
-<p>As aulas ficam gravadas na Hotmart para você rever quando quiser ao longo dos 6 meses. Ao entrar, você já tem acesso a todas as aulas da turma anterior.</p>
+<p>Toda quinta tem aula ao vivo. Quem quiser assiste presencialmente, no Rio, e quem está longe entra pelo Zoom. Ela fica gravada na Hotmart para você rever quando quiser ao longo dos 6 meses. Ao entrar, você já tem acesso a todas as aulas da turma anterior.</p>
 <p class="note"><strong>Importante:</strong> esta mentoria não é indicada para médicos que pretendem atender a preços populares ou por planos de saúde. O foco é medicina de alta performance e resultados diferenciados.</p>
 </div>
 </div>
 
 <div class="features reveal" style="margin-top:clamp(40px,6vw,72px)">
 <article><span class="n">i.</span><h3>Prática real em consultório</h3><p>Você acompanha atendimentos reais lado a lado com o Dr. Guthyerres, com total privacidade (apenas você, o paciente e o mentor), observando a aplicação dos protocolos em casos complexos e variados. O objetivo é dar segurança para prescrever e precisão no manejo de terapias hormonais e implantes.</p></article>
-<article><span class="n">ii.</span><h3>Aulas gravadas para rever</h3><p>O conteúdo é atualizado com as evidências científicas mais recentes e vai dos fundamentos fisiológicos às condutas do consultório. As aulas ficam gravadas na Hotmart durante os 6 meses, e você entra já com acesso às aulas da turma anterior.</p></article>
+<article><span class="n">ii.</span><h3>Aula ao vivo toda quinta</h3><p>O conteúdo é atualizado com as evidências científicas mais recentes e vai dos fundamentos fisiológicos às condutas do consultório. As aulas ficam gravadas na Hotmart durante os 6 meses, e você entra já com acesso às aulas da turma anterior.</p></article>
 <article><span class="n">iii.</span><h3>Networking profissional</h3><p>A mentoria aproxima médicos interessados nas mesmas áreas de atuação. Essa rede costuma resultar em parcerias profissionais, troca de experiências e apoio que continua depois do fim do programa.</p></article>
 <article><span class="n">iv.</span><h3>Grupo fechado de mentorados</h3><p>Um grupo com todos os mentorados ativos, onde são compartilhados casos e condutas. Se você estiver com um paciente na sua frente e tiver dúvida, pode perguntar ali: o Dr. Guthyerres responde e os outros médicos também dão a opinião deles.</p></article>
 </div>
@@ -309,10 +309,10 @@ home_body = f'''<main id="conteudo">
 <h3>Dois formatos, o mesmo conteúdo</h3>
 <div class="places">
 <article><h3>Presencial</h3><p>Além das aulas, você acompanha o Dr. Guthyerres no consultório uma vez a cada duas semanas. Esses dias ficam reservados para você desde o fechamento do contrato.</p>
-<ul class="check"><li>Aulas da mentoria, gravadas para rever</li><li>Consultório a cada duas semanas, com datas reservadas</li><li>Prática presencial da técnica de colocação de implantes</li><li>Grupo fechado de mentorados</li></ul>
+<ul class="check"><li>Aula ao vivo toda quinta, no Rio ou pelo Zoom, gravada para rever</li><li>Consultório a cada duas semanas, com datas reservadas</li><li>Prática presencial da técnica de colocação de implantes</li><li>Grupo fechado de mentorados</li></ul>
 <p class="fmt-note"><strong>Na prática:</strong> os médicos que vêm ao consultório sempre percebem a diferença que esses dias fazem, principalmente na técnica de colocação de implantes.</p></article>
 <article><h3>Online</h3><p>Além das aulas, o Dr. Guthyerres separa os casos mais interessantes do consultório para discussão, principalmente os que fogem do comum e os que tiveram algum efeito fora do esperado.</p>
-<ul class="check"><li>Aulas da mentoria, gravadas para rever</li><li>Discussão de casos reais selecionados</li><li>Dias avulsos de consultório, pagos à parte</li><li>Grupo fechado de mentorados</li></ul>
+<ul class="check"><li>Aula ao vivo toda quinta, no Rio ou pelo Zoom, gravada para rever</li><li>Discussão de casos reais selecionados</li><li>Dias avulsos de consultório, pagos à parte</li><li>Grupo fechado de mentorados</li></ul>
 <p class="fmt-note"><strong>Mora fora do Rio?</strong> A maioria escolhe o online e encaixa dois ou três dias seguidos de consultório quando viaja para a cidade para acompanhar o dia a dia do consultório e ver as consultas na prática.</p></article>
 </div>
 </div>
@@ -562,7 +562,7 @@ home_body = f'''<main id="conteudo">
 <div class="guarantee one reveal">
 <article><h3>Reembolso se não for útil para você</h3><p>Se você estiver acompanhando as aulas e não sentir que o conteúdo está sendo útil para o seu desenvolvimento profissional, tem direito a reembolso.</p></article>
 </div>
-<div class="cta-row reveal"><a class="btn dark" href="{FORM}" {EXT}>Quero participar da próxima turma</a></div>
+<div class="cta-row reveal"><a class="btn dark" href="{FORM}" {EXT}>Quero participar da mentoria</a></div>
 </div>
 </section>
 
@@ -571,11 +571,11 @@ home_body = f'''<main id="conteudo">
 <div class="section-head reveal">
 <p class="kicker"><i>08</i> Onde acontece</p>
 <h2 id="h-locais">No Rio de Janeiro <em>e online</em></h2>
-<p>A vivência em consultório acontece na <a href="https://clinicaqora.com.br/" target="_blank" rel="noopener">Clínica QORA</a>, na Barra da Tijuca. As aulas e as discussões de caso são feitas por videochamada.</p>
+<p>A vivência em consultório acontece na <a href="https://clinicaqora.com.br/" target="_blank" rel="noopener">Clínica QORA</a>, na Barra da Tijuca. A aula de quinta é ao vivo, e você escolhe: presencialmente, no Rio, ou pelo Zoom.</p>
 </div>
 <div class="places reveal">
 <article><h3>Clínica QORA · Barra da Tijuca</h3><address>Av. João Cabral de Mello Neto, 850, bloco 2, sala 323<br>Barra da Tijuca, Rio de Janeiro – RJ<br>CEP 22775-057</address><p class="place-links"><a class="link" href="{MAP_BARRA}" {EXT}>Ver no mapa</a><a class="link" href="https://clinicaqora.com.br/" {EXT}>Site da Clínica QORA</a></p></article>
-<article><h3>Online</h3><address>Aulas e discussões de caso por videochamada, de qualquer lugar do Brasil.<br>As aulas ficam gravadas para rever.</address><a class="link" href="#formatos">Ver os dois formatos</a></article>
+<article><h3>Online</h3><address>Aula ao vivo toda quinta e discussões de caso por videochamada, de qualquer lugar do Brasil.<br>As aulas ficam gravadas para rever.</address><a class="link" href="#formatos">Ver os dois formatos</a></article>
 </div>
 <div class="callout reveal" id="contato">
 <div><h3>Agende uma videochamada</h3><p>Quer tirar todas as dúvidas antes de se inscrever na mentoria? Agende uma videochamada com a equipe e entenda, de forma clara e personalizada, como funciona a metodologia.</p></div>
@@ -779,20 +779,20 @@ write("site.webmanifest", json.dumps({
 faq_md = "\n".join(f"### {strip_tags(q)}\n{strip_tags(a)}\n" for q, a in FAQ_HOME)
 write("llms.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 
-> A Mentoria GC é a mentoria médica do Dr. Guthyerres Carvalho: um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aulas gravadas, discussão de casos reais e vivência em consultório, no Rio de Janeiro (Clínica QORA, Barra da Tijuca). Mentor: Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126.
+> A Mentoria GC é a mentoria médica do Dr. Guthyerres Carvalho: um treinamento de 6 meses para médicos que querem atuar com segurança em emagrecimento e reposição hormonal. Pode ser feito no formato presencial ou online e combina aula ao vivo toda quinta, discussão de casos reais e vivência em consultório, no Rio de Janeiro (Clínica QORA, Barra da Tijuca). Mentor: Dr. Guthyerres Carvalho Santos, médico, CRM-RJ 01070126.
 
 ## Fatos principais
 
 - Público: médicos que estão começando em emagrecimento e reposição hormonal.
 - Duração: 6 meses.
 - Formatos: presencial (aulas mais acompanhamento no consultório uma vez a cada duas semanas, com datas reservadas) ou online (aulas mais discussão de casos selecionados, com dias avulsos de consultório pagos à parte).
-- Aulas: gravadas na Hotmart para rever durante os 6 meses; quem entra tem acesso às aulas da turma anterior.
+- Aulas: ao vivo toda quinta, presencial no Rio ou pelo Zoom, e gravadas na Hotmart para rever durante os 6 meses; quem entra tem acesso às aulas da turma anterior.
 - Método: sem protocolos fechados; o médico aprende a raciocinar em cima de cada caso.
 - Temas: emagrecimento, hipogonadismo e reposição de testosterona (TRT), menopausa, lipedema, implantes hormonais absorvíveis e silásticos, sarcopenia, osteoporose, estratégias dietéticas para atletas e obesidade, fitoterapia e gestão de carreira (captação de pacientes, vendas, marketing, posicionamento digital, organização fiscal).
 - Suporte: grupo fechado com todos os mentorados ativos, com casos e dúvidas respondidos pelo mentor.
 - Garantia: reembolso se o participante estiver acompanhando as aulas e não sentir que estão sendo úteis.
 - Não é indicada para: médicos que pretendem atender por planos de saúde ou a preços populares, ou que buscam protocolos prontos.
-- Local: Clínica QORA, Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, Brasil. Aulas e discussões de caso por videochamada.
+- Local: Clínica QORA, Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, Brasil. Aula ao vivo toda quinta, presencial no Rio ou pelo Zoom.
 - Inscrição: formulário de candidatura em {FORM}
 - Contato: WhatsApp +55 21 99038-4471; guthyerrescarvalho@hotmail.com; Instagram @drguthyerrescs
 
