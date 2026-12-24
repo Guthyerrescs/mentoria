@@ -638,7 +638,7 @@ pol_desc = "Quais dados a Mentoria GC recebe, para que servem e como pedir para 
 pol_graph = [
     WEBSITE, ORG,
     {"@type": "WebPage", "@id": BASE + P_PATH + "#webpage", "url": BASE + P_PATH, "name": pol_title, "description": pol_desc, "inLanguage": "pt-BR",
-     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-23"},
+     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-24"},
 ]
 WA_POL = '<a href="https://wa.me/5521990384471" target="_blank" rel="noopener">https://wa.me/5521990384471</a>'
 pol_body = f"""<main id="conteudo">
@@ -648,7 +648,7 @@ pol_body = f"""<main id="conteudo">
 <div>
 <nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Política de privacidade</nav>
 <h1>Política de <em>privacidade</em></h1>
-<p class="byline">Última atualização: 23 de dezembro de 2026</p>
+<p class="byline">Última atualização: 24 de dezembro de 2026</p>
 </div>
 </div>
 </section>
@@ -695,9 +695,10 @@ pol_body = f"""<main id="conteudo">
 <li>Meta: anúncios, formulários no Instagram e no Facebook, e WhatsApp</li>
 <li>SurveyMonkey: formulário de candidatura</li>
 <li>Zoom: aulas ao vivo</li>
+<li>Google: e-mails para quem pediu os próximos casos e convites da mentoria</li>
 <li>Hotmart: pagamento e acesso às aulas</li>
 <li>Vercel: hospedagem deste site</li>
-<li>Windsor.ai e Claude, assistente de inteligência artificial da Anthropic: leitura do resultado dos anúncios e organização da lista de inscritos</li>
+<li>Windsor.ai e Claude, assistente de inteligência artificial da Anthropic: leitura do resultado dos anúncios e organização das listas de inscritos e de candidatos</li>
 <li>Apple: cópia dos nossos arquivos de trabalho no iCloud</li>
 </ul>
 <p>Também podemos entregar dados a autoridades quando a lei exigir. Algumas dessas empresas guardam informações fora do Brasil. Nesses casos, a transferência segue as regras da LGPD, e cada empresa tem também a própria política de privacidade.</p>
@@ -723,7 +724,7 @@ pol_body = f"""<main id="conteudo">
 <p>Faça o pedido pelo WhatsApp +55 21 99038-4471. Podemos pedir uma confirmação de identidade, para não entregar seus dados a outra pessoa. Respondemos em até 15 dias. Você também pode reclamar à Agência Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
 
 <h2>8. Cookies</h2>
-<p>Este site não usa cookies de publicidade nem de medição de visitas. Os links para o formulário, o WhatsApp, o Instagram e a Hotmart levam a páginas de outras empresas, que podem usar cookies próprios. Se isso mudar neste site, esta página será atualizada antes.</p>
+<p>Este site não usa cookies de publicidade nem de medição de visitas. Os links para o formulário, o WhatsApp, o Instagram e a Hotmart levam a páginas de outras empresas, que podem usar cookies próprios. Se isso mudar neste site, esta página será atualizada antes. Na página de inscrição da aula, as suas respostas ficam guardadas no seu próprio navegador até você fechar a aba. Isso serve para o botão do grupo continuar na tela quando você volta do WhatsApp. Nós não recebemos essa cópia.</p>
 
 <h2>9. Segurança</h2>
 <p>O acesso aos dados fica restrito a quem precisa deles para trabalhar. Nenhum sistema é totalmente imune a falhas. Se houver um incidente com risco relevante para você, avisaremos você e a ANPD, como manda a lei.</p>
@@ -767,7 +768,7 @@ Sitemap: {BASE}/sitemap.xml
 write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{BASE}/</loc><lastmod>{MODIFIED}</lastmod></url>
-  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({
