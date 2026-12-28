@@ -4,11 +4,11 @@ OUT = sys.argv[1]
 BASE = "https://mentoria.drguthyerrescarvalho.com.br"
 MAIN = "https://drguthyerrescarvalho.com.br/"
 FORM = "https://pt.surveymonkey.com/r/R7CD6CV"
-WA = "https://wa.me/5521990384471"
+WA = "https://wa.me/5521975003188"
 IG = "https://www.instagram.com/drguthyerrescs/"
 LINKTREE = "https://linktr.ee/DrGuthyerrescarvalho"
 MAP_BARRA = "https://www.google.com/maps/search/?api=1&query=Av.+Jo%C3%A3o+Cabral+de+Mello+Neto%2C+850%2C+Barra+da+Tijuca%2C+Rio+de+Janeiro"
-MODIFIED = "2026-12-24"
+MODIFIED = "2026-12-28"
 EXT = 'target="_blank" rel="noopener"'
 
 PERSON = {
@@ -34,7 +34,7 @@ ORG = {
     "logo": BASE + "/assets/img/icon-512.png?v=2",
     "founder": {"@id": MAIN + "#medico"},
     "email": "guthyerrescarvalho@hotmail.com",
-    "telephone": "+55-21-99038-4471",
+    "telephone": "+55-21-97500-3188",
     "sameAs": [IG],
     "address": {"@type": "PostalAddress", "streetAddress": "Av. João Cabral de Mello Neto, 850, bl 2, sl 323", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "postalCode": "22775-057", "addressCountry": "BR"},
 }
@@ -149,7 +149,7 @@ def footer(legal=LEGAL_HOME):
 <div>
 <h3>Contato</h3>
 <ul>
-<li><a href="{WA}" {EXT}>WhatsApp: +55 21 99038-4471</a></li>
+<li><a href="{WA}" {EXT}>WhatsApp: +55 21 97500-3188</a></li>
 <li><a href="mailto:guthyerrescarvalho@hotmail.com">guthyerrescarvalho@hotmail.com</a></li>
 <li><a href="{IG}" {EXT}>Instagram: @drguthyerrescs</a></li>
 <li><address>Av. João Cabral de Mello Neto, 850<br>Barra da Tijuca, Rio de Janeiro – RJ<br>22775-057</address></li>
@@ -638,9 +638,9 @@ pol_desc = "Quais dados a Mentoria GC recebe, para que servem e como pedir para 
 pol_graph = [
     WEBSITE, ORG,
     {"@type": "WebPage", "@id": BASE + P_PATH + "#webpage", "url": BASE + P_PATH, "name": pol_title, "description": pol_desc, "inLanguage": "pt-BR",
-     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-24"},
+     "isPartOf": {"@id": BASE + "/#website"}, "dateModified": "2026-12-28"},
 ]
-WA_POL = '<a href="https://wa.me/5521990384471" target="_blank" rel="noopener">https://wa.me/5521990384471</a>'
+WA_POL = '<a href="https://wa.me/5521975003188" target="_blank" rel="noopener">https://wa.me/5521975003188</a>'
 pol_body = f"""<main id="conteudo">
 
 <section class="hero inner">
@@ -648,7 +648,7 @@ pol_body = f"""<main id="conteudo">
 <div>
 <nav class="crumbs" aria-label="Trilha de navegação"><a href="/">Mentoria GC</a> &nbsp;/&nbsp; Política de privacidade</nav>
 <h1>Política de <em>privacidade</em></h1>
-<p class="byline">Última atualização: 24 de dezembro de 2026</p>
+<p class="byline">Última atualização: 28 de dezembro de 2026</p>
 </div>
 </div>
 </section>
@@ -661,7 +661,7 @@ pol_body = f"""<main id="conteudo">
 
 <h2>1. Quem é o responsável</h2>
 <p>A responsável pelos dados é a GCS Instituto de Educação e Treinamento Ltda (GC Educação), CNPJ 31.173.821/0001-53, empresa do Dr. Guthyerres Carvalho Santos, médico, <span style="white-space:nowrap">CRM-RJ 01070126</span>. Endereço: Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, CEP 22775-057.</p>
-<p>Para qualquer assunto sobre seus dados, fale com a equipe pelo WhatsApp +55 21 99038-4471 ({WA_POL}).</p>
+<p>Para qualquer assunto sobre seus dados, fale com a equipe pelo WhatsApp +55 21 97500-3188 ({WA_POL}).</p>
 
 <h2>2. Quais dados recebemos</h2>
 <ul>
@@ -721,7 +721,7 @@ pol_body = f"""<main id="conteudo">
 <li>retirar o consentimento, ou não dar, e saber o que muda com isso;</li>
 <li>se opor a um uso de que discorde.</li>
 </ul>
-<p>Faça o pedido pelo WhatsApp +55 21 99038-4471. Podemos pedir uma confirmação de identidade, para não entregar seus dados a outra pessoa. Respondemos em até 15 dias. Você também pode reclamar à Agência Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
+<p>Faça o pedido pelo WhatsApp +55 21 97500-3188. Podemos pedir uma confirmação de identidade, para não entregar seus dados a outra pessoa. Respondemos em até 15 dias. Você também pode reclamar à Agência Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
 
 <h2>8. Cookies</h2>
 <p>Este site não usa cookies de publicidade nem de medição de visitas. Os links para o formulário, o WhatsApp, o Instagram e a Hotmart levam a páginas de outras empresas, que podem usar cookies próprios. Se isso mudar neste site, esta página será atualizada antes. Na página de inscrição da aula, as suas respostas ficam guardadas no seu próprio navegador até você fechar a aba. Isso serve para o botão do grupo continuar na tela quando você volta do WhatsApp. Nós não recebemos essa cópia.</p>
@@ -768,7 +768,7 @@ Sitemap: {BASE}/sitemap.xml
 write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{BASE}/</loc><lastmod>{MODIFIED}</lastmod></url>
-  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>{BASE}{P_PATH}</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
 """)
 write("site.webmanifest", json.dumps({
@@ -795,7 +795,7 @@ write("llms.txt", f"""# Mentoria GC · Dr. Guthyerres Carvalho
 - Não é indicada para: médicos que pretendem atender por planos de saúde ou a preços populares, ou que buscam protocolos prontos.
 - Local: Clínica QORA, Av. João Cabral de Mello Neto, 850, bloco 2, sala 323, Barra da Tijuca, Rio de Janeiro, RJ, Brasil. Aula ao vivo toda quinta, presencial no Rio ou pelo Zoom.
 - Inscrição: formulário de candidatura em {FORM}
-- Contato: WhatsApp +55 21 99038-4471; guthyerrescarvalho@hotmail.com; Instagram @drguthyerrescs
+- Contato: WhatsApp +55 21 97500-3188; guthyerrescarvalho@hotmail.com; Instagram @drguthyerrescs
 
 ## Páginas
 
